@@ -7,45 +7,28 @@
 <title>Em manutenção | Legado que Ensina</title>
 <style>
 *{box-sizing:border-box}
-:root{--ink:#202640;--muted:#72798b;--accent:#697bd3;--paper:#f8f7f3}
-body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;display:grid;place-items:center;padding:32px;overflow:hidden}
-main{width:min(980px,100%);min-height:520px;display:grid;grid-template-columns: .92fr 1.08fr;align-items:center;gap:clamp(36px,7vw,92px)}
-.visual{position:relative;display:grid;place-items:center;min-height:390px}
-.orbit{position:absolute;width:min(340px,75vw);aspect-ratio:1;border:1px solid rgba(105,123,211,.19);border-radius:50%;animation:rotate 28s linear infinite}
-.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(105,123,211,.13);border-radius:50%}
-.orbit:before{inset:22px}.orbit:after{inset:48px}
-.orbit-dot{position:absolute;top:12%;left:18%;width:9px;height:9px;background:var(--accent);border-radius:50%;box-shadow:0 0 0 7px rgba(105,123,211,.10)}
-.logo-wrap{position:relative;width:220px;height:220px;display:grid;place-items:center;animation:float 5s ease-in-out infinite}
-.logo{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 16px 20px rgba(32,38,64,.09))}
-.copy{padding:30px 0}
-.eyebrow{display:flex;align-items:center;gap:12px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#68718a;font-weight:700}
-.eyebrow:before{content:"";width:30px;height:1px;background:var(--accent)}
-h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(54px,7vw,82px);font-weight:400;letter-spacing:-.055em;line-height:.98;margin:28px 0 24px}
-h1 em{color:var(--accent);font-weight:400}
-.message{max-width:410px;color:var(--muted);font-size:15px;line-height:1.9;margin:0}
-.status{display:flex;align-items:center;gap:10px;margin-top:34px;color:#777f91;font-size:11px;letter-spacing:.04em}
-.pulse{width:7px;height:7px;border-radius:50%;background:#8b9be8;box-shadow:0 0 0 0 rgba(105,123,211,.4);animation:pulse 2s ease-out infinite}
-.footer{margin-top:65px;color:#9298a7;font-size:10px;letter-spacing:.08em}
-.footer strong{display:block;color:#303852;font-size:11px;letter-spacing:.04em;margin-bottom:8px}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-@keyframes rotate{to{transform:rotate(360deg)}}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(105,123,211,.38)}70%{box-shadow:0 0 0 8px rgba(105,123,211,0)}100%{box-shadow:0 0 0 0 rgba(105,123,211,0)}}
-@media(max-width:650px){body{padding:22px;overflow:auto}main{grid-template-columns:1fr;gap:6px;min-height:auto;text-align:center}.visual{min-height:250px}.orbit{width:230px}.logo-wrap{width:150px;height:150px}.copy{padding:8px 0 20px}.eyebrow{justify-content:center}h1{font-size:60px;margin:22px 0 18px}.message{margin:0 auto;font-size:14px}.status{justify-content:center;margin-top:26px}.footer{margin-top:48px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;min-height:100vh;background:#f8f7f3;color:#292d3d;font-family:Arial,Helvetica,sans-serif;display:flex;align-items:center;justify-content:center;padding:32px}
+main{width:min(850px,100%);display:flex;align-items:center;gap:clamp(42px,8vw,100px)}
+.brand{flex:0 0 220px;display:flex;align-items:center;justify-content:center}
+.brand img{display:block;width:100%;height:auto;max-height:240px;object-fit:contain}
+.content{max-width:440px;animation:appear .8s ease both}
+h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:clamp(48px,6vw,68px);line-height:1.02;letter-spacing:-.045em;margin:0 0 22px;color:#252a3c}
+h1 span{color:#6879c9}
+p{margin:0;color:#727789;font-size:15px;line-height:1.85}
+.signature{margin-top:42px;padding-top:18px;border-top:1px solid #deded9;color:#777d8c;font-size:10px;letter-spacing:.12em}
+.signature strong{display:block;color:#30364a;font-size:11px;letter-spacing:.08em;margin-bottom:7px}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){body{padding:28px 24px}main{flex-direction:column;gap:28px;text-align:center}.brand{flex:0 0 auto;width:155px}.brand img{max-height:165px}.content{max-width:390px}h1{font-size:54px;margin-bottom:17px}.signature{margin-top:32px}}
+@media(prefers-reduced-motion:reduce){.content{animation:none}}
 </style>
 </head>
 <body>
 <main>
-<section class="visual" aria-label="Logomarca Legado que Ensina">
-<div class="orbit"><span class="orbit-dot"></span></div>
-<div class="logo-wrap"><img class="logo" src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></div>
-</section>
-<section class="copy">
-<div class="eyebrow">Estamos preparando algo especial</div>
-<h1>Voltamos<br><em>logo.</em></h1>
-<p class="message">Nosso site está passando por melhorias para receber você ainda melhor. Em breve estaremos de volta.</p>
-<div class="status"><span class="pulse"></span> Em breve, uma nova experiência.</div>
-<div class="footer"><strong>LEGADO QUE ENSINA</strong>Aprender hoje, transformar sempre.</div>
+<div class="brand"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></div>
+<section class="content">
+<h1>Voltamos<br><span>logo.</span></h1>
+<p>Estamos fazendo alguns ajustes no nosso site. Em breve, estaremos de volta para receber você.</p>
+<div class="signature"><strong>LEGADO QUE ENSINA</strong>Aprender hoje, transformar sempre.</div>
 </section>
 </main>
 </body>
