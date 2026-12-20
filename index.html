@@ -20,7 +20,7 @@
 .hero[data-theme="green"]{--hero-bg:#28785f;--hero-accent:#ffe08a;--hero-soft:#e3f4eb;--hero-image:url('https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1800&q=85')}
 .hero[data-theme="blue"]{--hero-bg:#254b78;--hero-accent:#ffbd86;--hero-soft:#e3edf8;--hero-image:url('https://i.imgur.com/7CBdXEq.png')}
 .hero>.container{position:relative;z-index:1}
-.hero:after{z-index:2;pointer-events:none}
+.hero:after{content:"";position:absolute;z-index:2;pointer-events:none;left:0;right:0;bottom:0;height:76px;border-radius:0;background:linear-gradient(to bottom,transparent 0 48%,#fff 48% 100%),radial-gradient(ellipse 10% 58% at 6% 53%,#fff 98%,transparent 100%),radial-gradient(ellipse 12% 72% at 19% 48%,#fff 98%,transparent 100%),radial-gradient(ellipse 11% 62% at 33% 54%,#fff 98%,transparent 100%),radial-gradient(ellipse 13% 76% at 49% 47%,#fff 98%,transparent 100%),radial-gradient(ellipse 11% 62% at 64% 54%,#fff 98%,transparent 100%),radial-gradient(ellipse 13% 74% at 80% 48%,#fff 98%,transparent 100%),radial-gradient(ellipse 11% 60% at 94% 53%,#fff 98%,transparent 100%)}
 .hero .eyebrow{color:var(--hero-accent)}
 .hero h1 span{color:var(--hero-accent)}
 .hero p{color:var(--hero-soft)}
