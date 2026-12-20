@@ -65,10 +65,7 @@ body{top:0!important;position:static!important}
  .navbar-nav{align-items:stretch}
 }
 
-/* Posicionamento fixo e independente do flex do menu */
-#language-picker{position:fixed!important;top:28px!important;left:max(16px,calc((100vw - 1180px)/2))!important;right:auto!important;z-index:1205!important;display:flex!important;flex-direction:row!important;align-items:center!important;gap:6px!important;margin:0!important;transform:none!important}
-#language-picker .language-option{flex:0 0 38px!important;width:38px!important;height:32px!important}
-@media(max-width:991px){#language-picker{top:26px!important;left:14px!important;right:auto!important}}
+
 
 
 /* Rodapé institucional e acesso rápido ao WhatsApp */
@@ -99,17 +96,18 @@ body{top:0!important;position:static!important}
 </style>
 </head>
 <body>
-<div class="language-picker" id="language-picker" aria-label="Escolher idioma">
-  <button class="language-option" type="button" data-lang="pt" aria-label="Português" title="Português"><img src="https://flagcdn.com/w40/br.png" alt="Brasil"></button>
-  <button class="language-option" type="button" data-lang="en" aria-label="English" title="English"><img src="https://flagcdn.com/w40/us.png" alt="Estados Unidos"></button>
-  <button class="language-option" type="button" data-lang="es" aria-label="Español" title="Español"><img src="https://flagcdn.com/w40/es.png" alt="Espanha"></button>
- </div>
+
 
 <div class="brand-stripe" aria-hidden="true"></div>
 <nav class="navbar navbar-expand-lg sticky-top shadow-sm">
  <div class="container"><a class="navbar-brand" href="index.html"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></a>
  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
  <div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav mx-auto"><li class="nav-item"><a class="nav-link" href="index.html#inicio">Início</a></li><li class="nav-item"><a class="nav-link" href="index.html#proposta">Nossa proposta</a></li><li class="nav-item"><a class="nav-link" href="index.html#atendimento">Atendimento</a></li><li class="nav-item"><a class="nav-link" href="index.html#sistema">Sistema</a></li><li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li></ul><a class="nav-contact mt-3 mt-lg-0" href="index.html#contato">Agendar conversa</a></div>
+ <div class="language-picker" id="language-picker" aria-label="Escolher idioma">
+  <button class="language-option" type="button" data-lang="pt" aria-label="Português" title="Português"><img src="https://flagcdn.com/w40/br.png" alt="Brasil"></button>
+  <button class="language-option" type="button" data-lang="en" aria-label="English" title="English"><img src="https://flagcdn.com/w40/us.png" alt="Estados Unidos"></button>
+  <button class="language-option" type="button" data-lang="es" aria-label="Español" title="Español"><img src="https://flagcdn.com/w40/es.png" alt="Espanha"></button>
+ </div>
  </div>
  
  <div id="google_translate_element" class="google-translate-hidden"></div>
