@@ -92,9 +92,12 @@ body{top:0!important;position:static!important}
 /* Cabeçalho da FAQ: mesmo comportamento da página inicial */
 .navbar{position:absolute!important;top:8px!important;left:0;right:0;width:100%;z-index:1100;padding:0!important;min-height:76px;height:auto}
 .navbar.scrolled{position:fixed!important;top:8px!important;left:0;right:0;width:100%;z-index:1100;background:#fff;box-shadow:0 4px 20px #21123b12;padding:10px 0!important}
-#language-picker{position:fixed!important;top:28px!important;left:max(16px,calc((100vw - 1180px)/2))!important;right:auto!important;z-index:1205!important;display:flex!important;flex-direction:row!important;align-items:center!important;gap:6px!important;margin:0!important;transform:none!important}
+/* Faixa colorida, menu e idiomas acompanham o cabeçalho como um único conjunto */
+.brand-stripe.scrolled{position:fixed!important;top:0!important;left:0!important;right:0!important}
+.navbar{position:relative}
+#language-picker{position:absolute!important;top:20px!important;left:max(16px,calc((100vw - 1180px)/2))!important;right:auto!important;z-index:1205!important;display:flex!important;flex-direction:row!important;align-items:center!important;gap:6px!important;margin:0!important;transform:none!important}
 #language-picker .language-option{flex:0 0 38px!important;width:38px!important;height:32px!important}
-@media(max-width:991px){#language-picker{top:26px!important;left:14px!important;right:auto!important}}
+@media(max-width:991px){#language-picker{top:18px!important;left:14px!important;right:auto!important}}
 
 </style>
 </head>
@@ -155,8 +158,13 @@ document.querySelectorAll('.language-option').forEach(button=>button.addEventLis
 
 <script>
 const faqNav=document.querySelector('.navbar');
-const updateFaqNav=()=>faqNav.classList.toggle('scrolled',window.scrollY>100);
-updateFaqNav();
-window.addEventListener('scroll',updateFaqNav,{passive:true});
+const faqStripe=document.querySelector('.brand-stripe');
+const updateFaqHeader=()=>{
+ const scrolled=window.scrollY>100;
+ faqNav.classList.toggle('scrolled',scrolled);
+ faqStripe.classList.toggle('scrolled',scrolled);
+};
+updateFaqHeader();
+window.addEventListener('scroll',updateFaqHeader,{passive:true});
 </script>
 </body></html>
