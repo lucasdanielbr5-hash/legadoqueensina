@@ -3,158 +3,108 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ffffff">
-<meta name="description" content="Legado que Ensina: conteúdos sobre aprendizagem, alfabetização e acompanhamento psicopedagógico em Londrina.">
-<title>Legado que Ensina | Aprendizagem em foco</title>
+<meta name="theme-color" content="#dce1e8">
+<meta name="description" content="Legado que Ensina — acompanhamento psicopedagógico, alfabetização e aulas particulares em Londrina.">
+<title>Legado que Ensina | Aprender hoje, transformar sempre</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#111b35;--blue:#2458c6;--ink:#171b27;--muted:#727887;--line:#e9ebf0;--paper:#fff;--soft:#f5f7fb}
+:root{--ink:#172033;--muted:#737d8c;--blue:#145bd7;--pale:#dce1e8;--line:#e8ebf0;--white:#fff}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',Arial,sans-serif}
+body{margin:0;background:var(--pale);color:var(--ink);font-family:'DM Sans',sans-serif}
 a{color:inherit;text-decoration:none}
-button{font:inherit}
-.wrap{width:min(1180px,calc(100% - 48px));margin:auto}
-.topline{background:var(--navy);color:#fff;font-size:11px}
-.topline .wrap{min-height:36px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.top-left{display:flex;align-items:center;gap:12px;white-space:nowrap}
-.tag-hot{background:#e84858;padding:5px 9px;border-radius:3px;font-size:9px;font-weight:800;letter-spacing:.08em}
-.top-right{opacity:.78;letter-spacing:.04em}
-header{background:#fff;border-bottom:1px solid var(--line)}
-.nav{height:88px;display:flex;align-items:center;justify-content:space-between;gap:28px}
-.brand{display:flex;align-items:center;min-width:180px}
-.brand img{display:block;width:180px;max-height:72px;object-fit:contain;object-position:left center}
-nav{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:700}
-nav a{padding:34px 0;border-bottom:2px solid transparent}
-nav a:hover,nav a.active{color:var(--blue);border-color:var(--blue)}
-.nav-cta{background:var(--blue);color:#fff;padding:12px 18px;border-radius:4px;font-size:12px;font-weight:700;white-space:nowrap}
-.menu{display:none;border:0;background:none;font-size:25px;color:var(--navy)}
-.topic-strip{padding:24px 0 27px;background:#fafbfe;border-bottom:1px solid #f0f1f5}
-.topics{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-.topic{display:flex;align-items:center;gap:12px;min-width:0}
-.topic img{width:58px;height:58px;border-radius:50%;object-fit:cover}
-.topic small{display:block;font-size:9px;text-transform:uppercase;letter-spacing:.08em;font-weight:800;margin-bottom:5px;color:#4772c9}
-.topic strong{font-family:Manrope,sans-serif;font-size:12px;line-height:1.35;display:block}
-main{padding:28px 0 70px}
-.lead-grid{display:grid;grid-template-columns:1.65fr 1fr;gap:18px}
-.feature{height:390px;position:relative;overflow:hidden;border-radius:8px;background:#26364a;color:#fff}
-.feature img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
-.feature:hover img,.story:hover img{transform:scale(1.035)}
-.feature:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,13,25,.86),rgba(7,13,25,.03) 72%)}
-.feature-copy{position:absolute;z-index:1;left:30px;right:30px;bottom:28px}
-.category{display:inline-block;font-size:9px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;padding:6px 9px;border-radius:3px;background:#e74c78;color:white}
-.category.blue{background:#326bd4}.category.green{background:#32966e}.category.orange{background:#e5a12b}
-.feature h1{font:800 clamp(26px,3.4vw,42px)/1.12 Manrope,sans-serif;letter-spacing:-.04em;max-width:600px;margin:12px 0 9px}
-.feature p{margin:0;font-size:14px;line-height:1.55;color:#e7eaf0;max-width:520px}
-.meta{font-size:10px;color:#8a91a1;margin-top:14px}
-.feature .meta{color:#e2e5eb}
-.side-stories{display:flex;flex-direction:column;gap:12px}
-.side-story{display:grid;grid-template-columns:116px 1fr;gap:14px;align-items:center;min-height:120px;border-bottom:1px solid var(--line);padding-bottom:12px}
-.side-story:last-child{border:0}
-.side-story img{width:116px;height:106px;object-fit:cover;border-radius:5px}
-.side-story small{font-size:9px;text-transform:uppercase;font-weight:800;letter-spacing:.06em;color:#4772c9}
-.side-story h2{font:800 14px/1.3 Manrope,sans-serif;margin:6px 0}
-.side-story .meta{margin-top:7px}
-.promo{margin:25px 0 34px;background:#244fb0;color:#fff;border-radius:7px;min-height:112px;padding:22px 30px;display:flex;align-items:center;justify-content:space-between;gap:24px;position:relative;overflow:hidden}
-.promo:after{content:"";position:absolute;width:260px;height:260px;border:1px solid rgba(255,255,255,.15);border-radius:50%;right:18%;top:-130px}
-.promo-copy{position:relative;z-index:1}
-.promo small{font-size:9px;letter-spacing:.13em;text-transform:uppercase;opacity:.8;font-weight:800}
-.promo h2{font:800 clamp(19px,2.5vw,27px)/1.2 Manrope,sans-serif;margin:6px 0 0}
-.promo a{position:relative;z-index:1;background:#fff;color:#214a9f;padding:13px 21px;border-radius:4px;font-size:11px;font-weight:800;white-space:nowrap}
-.section-head{display:flex;align-items:center;justify-content:space-between;margin:32px 0 17px}
-.section-head h2{font:800 22px Manrope,sans-serif;margin:0;letter-spacing:-.04em}
-.section-head h2:after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#e64b71;margin:0 0 3px 8px}
-.section-head a{font-size:11px;color:var(--blue);font-weight:800}
-.story-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.story{min-width:0;overflow:hidden}
-.story .photo{height:150px;overflow:hidden;border-radius:6px;background:#eef0f4}
-.story img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
-.story small{display:block;font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#4772c9;margin-top:12px}
-.story h3{font:800 14px/1.35 Manrope,sans-serif;margin:6px 0 0}
-.story .meta{margin-top:9px}
-.lower-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:30px;margin-top:42px}
-.panel-title{font:800 21px Manrope,sans-serif;margin:0 0 16px}
-.panel-title:after{content:"";display:inline-block;width:6px;height:6px;background:#2c75d5;border-radius:50%;margin:0 0 3px 8px}
-.editorial{display:grid;grid-template-columns:1.1fr 1fr;gap:18px}
-.editorial-main{position:relative;height:290px;border-radius:7px;overflow:hidden;color:#fff}
-.editorial-main img{width:100%;height:100%;object-fit:cover}
-.editorial-main:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,16,32,.8),transparent 70%)}
-.editorial-main div{position:absolute;z-index:1;bottom:20px;left:20px;right:20px}
-.editorial-main h3{font:800 20px/1.2 Manrope,sans-serif;margin:10px 0}
-.read-list{display:flex;flex-direction:column;gap:14px}
-.read-item{display:grid;grid-template-columns:28px 76px 1fr;align-items:center;gap:10px}
-.read-item b{font:800 19px Manrope;color:#315fbd}
-.read-item img{width:76px;height:66px;object-fit:cover;border-radius:4px}
-.read-item h3{font:700 12px/1.35 Manrope;margin:0}
-.read-item small{display:block;color:#8a90a0;font-size:9px;margin-top:5px}
-.social-panel{background:#f6f8fc;padding:22px;border-radius:7px}
-.social-panel p{font-size:13px;color:var(--muted);line-height:1.7;margin:0 0 18px}
-.social-link{display:flex;justify-content:space-between;align-items:center;background:#fff;padding:13px 15px;margin-top:8px;border:1px solid #edf0f5;border-radius:4px;font-size:12px;font-weight:700}
-.social-link span{color:var(--blue)}
-.newsletter{margin-top:36px;padding:22px 25px;background:#f7f8fb;border:1px solid #edf0f5;border-radius:7px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.newsletter h2{font:800 17px Manrope;margin:0 0 5px}
-.newsletter p{font-size:11px;color:var(--muted);margin:0}
-.newsletter a{background:var(--blue);color:#fff;padding:12px 19px;border-radius:4px;font-size:11px;font-weight:800;white-space:nowrap}
-footer{background:#101a33;color:#dce2ef;padding:38px 0 24px}
-.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:32px}
-.foot-brand img{width:150px;max-height:65px;object-fit:contain;object-position:left center;filter:brightness(0) invert(1)}
-.foot-brand p{max-width:250px;color:#aeb8cb;font-size:11px;line-height:1.7;margin-top:15px}
-footer h3{font-size:11px;margin:3px 0 14px;color:#fff}
-footer a,footer .foot-text{display:block;color:#aeb8cb;font-size:11px;margin:9px 0}
-.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:17px;color:#8995ad;font-size:10px;display:flex;justify-content:space-between;gap:15px}
-@media(max-width:850px){nav{gap:16px}.nav{gap:14px}.brand{min-width:140px}.brand img{width:145px}.lead-grid{grid-template-columns:1.35fr 1fr}.side-story{grid-template-columns:90px 1fr}.side-story img{width:90px;height:88px}.story-grid{grid-template-columns:repeat(2,1fr)}.foot-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:650px){.wrap{width:min(100% - 32px,520px)}.topline .wrap{min-height:32px}.top-right{display:none}.nav{height:72px}.brand img{width:150px}.menu{display:block}nav{display:none;position:absolute;z-index:5;top:104px;left:0;right:0;background:white;padding:12px 24px 22px;box-shadow:0 12px 18px rgba(20,30,50,.08);flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:13px 0;border-bottom:1px solid var(--line)}.nav-cta{display:none}.topic-strip{padding:17px 0}.topics{grid-template-columns:repeat(2,1fr);gap:16px 12px}.topic img{width:45px;height:45px}.topic strong{font-size:11px}.lead-grid{grid-template-columns:1fr}.feature{height:360px}.feature-copy{left:20px;right:20px;bottom:22px}.feature h1{font-size:31px}.side-stories{display:grid;grid-template-columns:1fr 1fr;gap:12px}.side-story{display:block;border:0;padding:0}.side-story img{width:100%;height:105px}.side-story h2{font-size:12px}.side-story .meta{display:none}.promo{padding:20px;align-items:flex-start;flex-direction:column;gap:14px}.promo a{padding:11px 16px}.section-head h2{font-size:19px}.story-grid{gap:20px 13px}.story .photo{height:125px}.story h3{font-size:12px}.lower-grid{grid-template-columns:1fr;gap:28px}.editorial{grid-template-columns:1fr}.editorial-main{height:260px}.read-list{gap:12px}.newsletter{align-items:flex-start;flex-direction:column}.foot-grid{grid-template-columns:1fr 1fr;gap:25px 18px}.foot-brand{grid-column:1/-1}.foot-bottom{flex-direction:column}.section-head{margin-top:28px}}
+.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+header{height:94px;display:flex;align-items:center}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:block;line-height:0}
+.logo img{width:176px;max-height:72px;object-fit:contain;object-position:left center;display:block}
+nav{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:700;color:#4b5668}
+nav a:hover{color:var(--blue)}
+.contact{background:var(--ink);color:white;padding:13px 20px;border-radius:30px;font-size:12px;font-weight:700}
+.menu{display:none;background:none;border:0;font-size:26px;color:var(--ink)}
+.hero{background:#fff;border-radius:20px;min-height:440px;display:grid;grid-template-columns:1fr 1.05fr;overflow:hidden;box-shadow:0 22px 55px rgba(35,49,70,.09)}
+.hero-copy{padding:58px 28px 55px 64px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.eyebrow{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--blue);font-weight:800;margin-bottom:18px}
+h1{font:800 clamp(34px,4.3vw,56px)/1.08 Manrope,sans-serif;letter-spacing:-.055em;margin:0;max-width:510px}
+h1 span{color:var(--blue)}
+.hero-copy p{font-size:14px;line-height:1.75;color:#7a8492;max-width:390px;margin:18px 0 24px}
+.primary{display:inline-flex;align-items:center;justify-content:center;background:#171b25;color:white;padding:14px 23px;border-radius:30px;font-size:12px;font-weight:700;transition:background .2s,transform .2s}
+.primary:hover{background:var(--blue);transform:translateY(-2px)}
+.hero-visual{position:relative;min-height:440px;padding:20px 20px 20px 0;display:flex;align-items:center;justify-content:center}
+.hero-visual img{width:100%;height:100%;max-height:400px;object-fit:cover;border-radius:13px;display:block}
+.hero-visual:after{content:"";position:absolute;inset:20px 20px 20px 0;border-radius:13px;background:linear-gradient(90deg,rgba(255,255,255,.08),transparent 35%);pointer-events:none}
+.blue-band{background:var(--blue);color:white;min-height:82px;border-radius:0 0 13px 13px;display:grid;grid-template-columns:repeat(3,1fr);align-items:center;margin:0 0 76px;padding:12px 42px}
+.stat{padding:0 24px;border-right:1px solid rgba(255,255,255,.25)}
+.stat:last-child{border:0}
+.stat strong{display:block;font:800 19px Manrope,sans-serif}
+.stat span{font-size:10px;opacity:.82;letter-spacing:.04em}
+section.content{padding:0 0 72px}
+.section-label{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--blue);font-weight:800;margin-bottom:12px}
+h2{font:800 clamp(25px,3vw,36px)/1.15 Manrope,sans-serif;letter-spacing:-.045em;margin:0}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:end;margin-bottom:30px}
+.intro p{font-size:14px;line-height:1.8;color:#667183;margin:0;max-width:490px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.service{background:#fff;border-radius:13px;padding:27px 25px;min-height:190px}
+.service .number{font:800 12px Manrope;color:var(--blue);margin-bottom:25px}
+.service h3{font:800 18px Manrope;margin:0 0 10px;letter-spacing:-.03em}
+.service p{font-size:12px;line-height:1.7;color:var(--muted);margin:0}
+.about{background:#fff;border-radius:16px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;margin-bottom:72px}
+.about-photo{min-height:300px}
+.about-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.about-copy{padding:44px 48px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.about-copy p{font-size:13px;line-height:1.8;color:var(--muted);margin:15px 0 22px;max-width:430px}
+.contact-panel{background:#172033;color:#fff;border-radius:16px;padding:42px 48px;display:flex;justify-content:space-between;align-items:center;gap:25px;margin-bottom:62px}
+.contact-panel .section-label{color:#9dbdff}
+.contact-panel p{font-size:12px;color:#c0c8d5;margin:10px 0 0}
+.contact-panel .primary{background:#fff;color:#172033;white-space:nowrap}
+footer{padding:0 0 30px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;color:#697587;font-size:11px}
+.foot img{width:145px;max-height:58px;object-fit:contain;object-position:left center}
+.foot p{margin:0}
+.reveal{animation:appear .7s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.wrap{width:min(100% - 30px,560px)}header{height:76px}.logo img{width:145px}nav{display:none}.menu{display:block}.contact{padding:11px 15px}.hero{grid-template-columns:1fr}.hero-copy{padding:38px 28px 28px}.hero-visual{min-height:260px;padding:0 18px 18px}.hero-visual img{height:260px}.hero-visual:after{inset:0 18px 18px}.blue-band{margin-bottom:58px;padding:12px 8px;min-height:76px}.stat{padding:0 10px}.stat strong{font-size:16px}.stat span{font-size:9px}.intro{grid-template-columns:1fr;gap:14px}.services{grid-template-columns:1fr}.service{min-height:0}.service .number{margin-bottom:15px}.about{grid-template-columns:1fr}.about-photo{min-height:220px}.about-copy{padding:30px 26px}.contact-panel{padding:30px 25px;align-items:flex-start;flex-direction:column}.foot{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{animation:none}.primary{transition:none}}
 </style>
 </head>
 <body>
-<div class="topline"><div class="wrap"><div class="top-left"><span class="tag-hot">EM DESTAQUE</span><span>Aprender é descobrir novas possibilidades todos os dias.</span></div><div class="top-right">LEGADO QUE ENSINA &nbsp; | &nbsp; LONDRINA · PR</div></div></div>
 <header><div class="wrap nav">
-<a class="brand" href="#inicio" aria-label="Legado que Ensina - início"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></a>
-<nav id="menu"><a class="active" href="#inicio">Início</a><a href="#destaques">Destaques</a><a href="#aprendizagem">Aprendizagem</a><a href="#familias">Para famílias</a><a href="#servicos">Atendimentos</a><a href="#contato">Contato</a></nav>
-<a class="nav-cta" href="https://wa.me/5543920036581">Fale conosco</a><button class="menu" aria-label="Abrir menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+<a class="logo" href="#inicio" aria-label="Legado que Ensina"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></a>
+<nav aria-label="Navegação principal"><a href="#sobre">O Legado</a><a href="#atendimentos">Atendimentos</a><a href="#contato">Contato</a></nav>
+<a class="contact" href="https://wa.me/5543920036581">Fale conosco</a>
+<button class="menu" aria-label="Menu">☰</button>
 </div></header>
-<div class="topic-strip"><div class="wrap topics">
-<a class="topic" href="#alfabetizacao"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=160&h=160&fit=crop" alt=""><span><small>Alfabetização</small><strong>Pequenos passos que constroem grandes conquistas</strong></span></a>
-<a class="topic" href="#aprendizagem"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=160&h=160&fit=crop" alt=""><span><small>Aprendizagem</small><strong>Cada criança tem seu próprio jeito de aprender</strong></span></a>
-<a class="topic" href="#familias"><img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?w=160&h=160&fit=crop" alt=""><span><small>Família e escola</small><strong>O diálogo também faz parte do aprendizado</strong></span></a>
-<a class="topic" href="#servicos"><img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=160&h=160&fit=crop" alt=""><span><small>Psicopedagogia</small><strong>Olhar atento para as necessidades de cada aluno</strong></span></a>
-</div></div>
-<main id="inicio" class="wrap">
-<section class="lead-grid" id="destaques">
-<a class="feature" href="#servicos"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1200&h=850&fit=crop" alt="Crianças em atividade de aprendizagem"><div class="feature-copy"><span class="category">Aprendizagem</span><h1>Aprender no próprio tempo também é avançar.</h1><p>Um espaço de acolhimento, escuta e caminhos possíveis para desenvolver habilidades.</p><div class="meta">LEGADO QUE ENSINA &nbsp; · &nbsp; ACOMPANHAMENTO INDIVIDUAL</div></div></a>
-<div class="side-stories">
-<a class="side-story" href="#alfabetizacao"><img src="https://images.unsplash.com/photo-1455390582262-044c3d2775df?w=320&h=260&fit=crop" alt="Caderno e escrita"><div><small>Alfabetização</small><h2>Leitura e escrita se desenvolvem com prática e confiança</h2><div class="meta">DICAS DE APRENDIZAGEM</div></div></a>
-<a class="side-story" href="#familias"><img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=320&h=260&fit=crop" alt="Criança brincando ao ar livre"><div><small>Para famílias</small><h2>Como perceber quando a criança precisa de apoio?</h2><div class="meta">ORIENTAÇÃO ÀS FAMÍLIAS</div></div></a>
-<a class="side-story" href="#aprendizagem"><img src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=320&h=260&fit=crop" alt="Materiais escolares"><div><small>Desenvolvimento</small><h2>Autonomia também se aprende no dia a dia</h2><div class="meta">ROTINA E DESENVOLVIMENTO</div></div></a>
+<main class="wrap" id="inicio">
+<section class="hero reveal">
+<div class="hero-copy">
+<div class="eyebrow">Educação • Aprendizagem • Desenvolvimento</div>
+<h1>Aprender é um caminho. <span>Vamos juntos?</span></h1>
+<p>Acompanhamento psicopedagógico, alfabetização e apoio individual para cada etapa da aprendizagem.</p>
+<a class="primary" href="https://wa.me/5543920036581">Conheça nossos atendimentos</a>
+</div>
+<div class="hero-visual"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1200&h=900&fit=crop" alt="Criança em atividade de aprendizagem"></div>
+</section>
+<div class="blue-band">
+<div class="stat"><strong>Individual</strong><span>OLHAR PARA CADA ESTUDANTE</span></div>
+<div class="stat"><strong>Presencial</strong><span>ATENDIMENTOS EM LONDRINA</span></div>
+<div class="stat"><strong>Com propósito</strong><span>APRENDER HOJE, TRANSFORMAR SEMPRE</span></div>
+</div>
+<section class="content" id="atendimentos">
+<div class="intro"><div><div class="section-label">Como podemos ajudar</div><h2>Um acompanhamento que respeita cada processo.</h2></div><p>Cada estudante tem sua história, seu ritmo e suas próprias maneiras de aprender. Nosso trabalho é compreender essas necessidades e construir caminhos possíveis.</p></div>
+<div class="services">
+<article class="service"><div class="number">01 / PSICOPEDAGOGIA</div><h3>Avaliação e intervenção</h3><p>Investigação das necessidades de aprendizagem e acompanhamento com propostas individualizadas.</p></article>
+<article class="service"><div class="number">02 / ALFABETIZAÇÃO</div><h3>Leitura e escrita</h3><p>Atividades para desenvolver habilidades de leitura, escrita, compreensão e autonomia.</p></article>
+<article class="service"><div class="number">03 / APOIO ESCOLAR</div><h3>Aulas particulares</h3><p>Acompanhamento dos conteúdos escolares e fortalecimento da aprendizagem no Ensino Fundamental.</p></article>
 </div>
 </section>
-<section class="promo" id="servicos"><div class="promo-copy"><small>ACOMPANHAMENTO INDIVIDUALIZADO · LONDRINA</small><h2>Um caminho de aprendizagem para cada criança.</h2></div><a href="https://wa.me/5543920036581">Conheça os atendimentos</a></section>
-<section id="aprendizagem"><div class="section-head"><h2>Conteúdos em destaque</h2><a href="#familias">Ver todos os temas →</a></div>
-<div class="story-grid">
-<a class="story" href="#alfabetizacao"><div class="photo"><img src="https://images.unsplash.com/photo-1455390582262-044c3d2775df?w=600&h=400&fit=crop" alt="Material de escrita"></div><small>Alfabetização</small><h3>O processo de aprender a ler e escrever vai além das letras</h3><div class="meta">APRENDIZAGEM E DESENVOLVIMENTO</div></a>
-<a class="story" href="#familias"><div class="photo"><img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?w=600&h=400&fit=crop" alt="Adulto acompanhando criança"></div><small>Família</small><h3>Pequenas atitudes que ajudam na rotina de estudos</h3><div class="meta">ORIENTAÇÕES PARA FAMÍLIAS</div></a>
-<a class="story" href="#aprendizagem"><div class="photo"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600&h=400&fit=crop" alt="Sala de aula"></div><small>Escola</small><h3>Respeitar diferentes formas de aprender faz diferença</h3><div class="meta">INCLUSÃO E APRENDIZAGEM</div></a>
-<a class="story" href="#servicos"><div class="photo"><img src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=600&h=400&fit=crop" alt="Livros e materiais escolares"></div><small>Psicopedagogia</small><h3>O que acontece em um acompanhamento psicopedagógico?</h3><div class="meta">CONHEÇA O ATENDIMENTO</div></a>
-</div></section>
-<section class="lower-grid" id="familias">
-<div><h2 class="panel-title">Aprendizagem em foco</h2><div class="editorial">
-<a class="editorial-main" href="#servicos"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=900&h=650&fit=crop" alt="Criança estudando"><div><span class="category blue">Desenvolvimento</span><h3>Mais do que acompanhar tarefas: fortalecer a relação com o aprender.</h3><div class="meta">LEGADO QUE ENSINA</div></div></a>
-<div class="read-list">
-<a class="read-item" href="#alfabetizacao"><b>01</b><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=180&h=150&fit=crop" alt=""><span><h3>O valor de uma rotina possível de estudos</h3><small>PARA FAMÍLIAS</small></span></a>
-<a class="read-item" href="#aprendizagem"><b>02</b><img src="https://images.unsplash.com/photo-1455390582262-044c3d2775df?w=180&h=150&fit=crop" alt=""><span><h3>Brincar, experimentar e construir conhecimento</h3><small>APRENDIZAGEM</small></span></a>
-<a class="read-item" href="#servicos"><b>03</b><img src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=180&h=150&fit=crop" alt=""><span><h3>Quando buscar uma avaliação psicopedagógica?</h3><small>PSICOPEDAGOGIA</small></span></a>
-</div></div></div>
-<aside><h2 class="panel-title">Estamos por perto</h2><div class="social-panel"><p>O Legado que Ensina acredita em uma educação que considera a história, o ritmo e as possibilidades de cada estudante.</p><a class="social-link" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram <span>Conheça →</span></a><a class="social-link" href="mailto:contact@legadoqueensina.com.br">E-mail <span>Escreva →</span></a><a class="social-link" href="https://wa.me/5543920036581">WhatsApp <span>Converse →</span></a></div></aside>
+<section class="about" id="sobre">
+<div class="about-photo"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1000&h=800&fit=crop" alt="Ambiente de aprendizagem"></div>
+<div class="about-copy"><div class="section-label">Sobre o Legado</div><h2>Aprender hoje, transformar sempre.</h2><p>O Legado que Ensina é um espaço psicopedagógico dedicado a acolher estudantes e famílias, valorizando as singularidades e as conquistas construídas ao longo do percurso.</p><a class="primary" href="https://wa.me/5543920036581">Converse com a gente</a></div>
 </section>
-<section class="newsletter" id="contato"><div><h2>Vamos conversar sobre aprendizagem?</h2><p>Entre em contato para conhecer os atendimentos presenciais em Londrina.</p></div><a href="https://wa.me/5543920036581">Fale com o Legado</a></section>
+<section class="contact-panel" id="contato"><div><div class="section-label">Vamos conversar?</div><h2>O próximo passo pode começar aqui.</h2><p>Entre em contato para saber mais sobre os atendimentos presenciais em Londrina.</p></div><a class="primary" href="https://wa.me/5543920036581">Chamar no WhatsApp ↗</a></section>
 </main>
-<footer><div class="wrap"><div class="foot-grid">
-<div class="foot-brand"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"><p>Um espaço dedicado à aprendizagem, ao desenvolvimento e às possibilidades de cada estudante.</p></div>
-<div><h3>Explore</h3><a href="#inicio">Início</a><a href="#destaques">Destaques</a><a href="#aprendizagem">Aprendizagem</a><a href="#familias">Para famílias</a></div>
-<div><h3>Atendimentos</h3><a href="#servicos">Acompanhamento psicopedagógico</a><a href="#servicos">Alfabetização</a><a href="#servicos">Aulas particulares</a></div>
-<div><h3>Contato</h3><a href="https://wa.me/5543920036581">WhatsApp</a><a href="mailto:contact@legadoqueensina.com.br">contact@legadoqueensina.com.br</a><span class="foot-text">Londrina · Paraná</span></div>
-</div><div class="foot-bottom"><span>© 2026 Legado que Ensina. Todos os direitos reservados.</span><span>Aprender hoje, transformar sempre.</span></div></div></footer>
+<footer><div class="wrap foot"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"><p>© 2026 Legado que Ensina · Londrina, Paraná</p><p>Aprender hoje, transformar sempre.</p></div></footer>
 </body>
 </html>
