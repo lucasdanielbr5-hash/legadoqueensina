@@ -3,43 +3,94 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#172B3A">
-<meta name="description" content="Legado que Ensina — voltamos logo. Acesse o sistema.">
-<title>Voltamos logo | Legado que Ensina</title>
+<meta name="theme-color" content="#5425A8">
+<meta name="description" content="Legado que Ensina — acompanhamento psicopedagógico individualizado em Londrina. Aprender hoje, transformar sempre.">
+<title>Legado que Ensina | Aprender hoje, transformar sempre</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 <style>
-*{box-sizing:border-box}
-:root{--navy:#172B3A;--paper:#F7F5F0;--rust:#B65E43;--muted:#66737A}
-html,body{margin:0;min-height:100%;background:var(--paper);color:var(--navy);font-family:'DM Sans',sans-serif}
-body{min-height:100vh;display:flex;flex-direction:column}
-header{height:104px;display:flex;align-items:center;width:min(1160px,calc(100% - 48px));margin:0 auto}
-.logo{display:block}
-.logo img{display:block;width:178px;max-height:76px;object-fit:contain}
-main{flex:1;display:grid;place-items:center;padding:55px 24px 100px}
-.message{width:min(720px,100%);text-align:center}
-.rule{width:46px;height:3px;background:var(--rust);margin:0 auto 34px}
-h1{font:500 clamp(48px,8vw,82px)/1.04 'Playfair Display',serif;letter-spacing:-.045em;margin:0 0 22px}
-p{font-size:15px;line-height:1.9;color:var(--muted);max-width:470px;margin:0 auto 34px}
-a.button{display:inline-flex;align-items:center;justify-content:center;gap:30px;background:var(--navy);color:#fff;text-decoration:none;padding:18px 25px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;transition:background .2s,transform .2s}
-a.button:hover{background:var(--rust);transform:translateY(-2px)}
-a.button span{font-size:19px;line-height:10px}
-footer{padding:22px 24px 28px;text-align:center;font-size:11px;color:#899197}
-@media(max-width:600px){header{height:84px}.logo img{width:150px}main{padding:40px 22px 80px}h1{font-size:55px}p{font-size:14px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+:root{--purple:#5425a8;--purple2:#6c39c5;--yellow:#ffd34e;--green:#65b98a;--ink:#29243a;--muted:#6f6a7b;--cream:#fffaf0;--pink:#f8dce5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'Nunito',sans-serif;background:#fff;overflow-x:hidden}
+h1,h2,h3,.brand{font-family:'Baloo 2',sans-serif;font-weight:800;letter-spacing:-.025em}
+.navbar{padding:17px 0;background:#fff;z-index:20}.navbar-brand img{width:166px;max-height:66px;object-fit:contain}.nav-link{font-weight:800;color:#484253!important;padding:12px 15px!important}.nav-link:hover{color:var(--purple)!important}.nav-cta{background:var(--yellow);border-radius:50px;padding:13px 23px;color:#34294b;text-decoration:none;font-weight:900;box-shadow:0 5px 0 #e8b92e;transition:.2s}.nav-cta:hover{transform:translateY(-2px);box-shadow:0 7px 0 #e8b92e}
+.hero{background:var(--purple);color:#fff;position:relative;isolation:isolate;padding:75px 0 125px;overflow:hidden}.hero:after{content:"";position:absolute;z-index:-1;left:-4%;right:-4%;bottom:-48px;height:100px;background:#fff;border-radius:50% 50% 0 0/65% 65% 0 0}.hero-kicker{display:inline-flex;align-items:center;gap:9px;background:#ffffff20;border:1px solid #ffffff38;border-radius:40px;padding:9px 16px;font-size:13px;font-weight:900;letter-spacing:.04em}.hero h1{font-size:clamp(2.8rem,5.2vw,5rem);line-height:1.03;margin:22px 0 20px;max-width:600px}.hero h1 span{color:var(--yellow)}.hero-copy{font-size:18px;line-height:1.7;color:#eee7ff;max-width:510px}.btn-yellow{background:var(--yellow);color:#34294b;border:0;border-radius:50px;padding:15px 25px;font-weight:900;box-shadow:0 5px 0 #e8b92e}.btn-yellow:hover{background:#ffe17c;color:#34294b;transform:translateY(-2px)}.btn-outline-light{border-radius:50px;padding:14px 23px;font-weight:900}.hero-visual{position:relative;min-height:410px;display:flex;align-items:center;justify-content:center}.hero-photo{width:min(410px,88%);height:390px;object-fit:cover;border-radius:48% 48% 34% 34%;border:9px solid #fff;box-shadow:0 22px 55px #2c126d77;transform:rotate(2deg)}.hero-sticker{position:absolute;display:grid;place-items:center;text-align:center;font-family:'Baloo 2';font-weight:800;color:var(--ink);border-radius:50%;width:112px;height:112px;background:var(--yellow);right:0;top:22px;transform:rotate(10deg);box-shadow:0 8px 0 #d9a927}.hero-sticker span{font-size:13px;line-height:1.1}.hero-doodle{position:absolute;color:var(--yellow);font-size:42px}.doodle-one{left:2%;top:8%}.doodle-two{right:7%;bottom:8%;font-size:34px}
+.section{padding:90px 0}.eyebrow{color:var(--purple2);font-size:13px;font-weight:900;letter-spacing:.13em;text-transform:uppercase}.section-title{font-size:clamp(2.3rem,4vw,3.5rem);line-height:1.08;margin:12px 0 18px}.section-copy{color:var(--muted);font-size:17px;line-height:1.8}.mission-photo-wrap{position:relative;padding:0 28px 25px 0}.mission-photo{width:100%;height:430px;object-fit:cover;border-radius:48% 48% 22px 22px}.mission-photo-wrap:after{content:"";position:absolute;z-index:-1;right:0;bottom:0;width:75%;height:75%;background:var(--yellow);border-radius:30px}.mission-note{position:absolute;left:-12px;bottom:55px;background:var(--green);color:#163d2a;border-radius:18px;padding:18px 22px;font-weight:900;box-shadow:0 8px 22px #183b2a22}.pillar{height:100%;padding:22px;border-radius:22px}.pillar h3{font-size:23px;margin:12px 0 7px}.pillar p{margin:0;line-height:1.65;color:#514b60}.pillar-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:15px;font-size:23px}.pillar.purple{background:#eee7fb}.pillar.green{background:#e3f5e9}.pillar.yellow{background:#fff4cf}.pillar.pink{background:#fceaf0}
+.services{background:var(--cream);position:relative}.services:before{content:"";position:absolute;top:-32px;left:-3%;width:106%;height:65px;background:var(--cream);border-radius:50%}.service-card{height:100%;padding:28px 25px;background:#fff;border-radius:24px;box-shadow:0 9px 30px #37215c0c;transition:.25s;border:1px solid #f0ebf6}.service-card:hover{transform:translateY(-7px);box-shadow:0 17px 35px #37215c18}.service-icon{width:64px;height:64px;display:grid;place-items:center;border-radius:20px;font-size:29px;margin-bottom:20px}.service-card h3{font-size:24px}.service-card p{color:var(--muted);line-height:1.7;margin:0}.service-card:nth-child(1) .service-icon{background:#eee5ff;color:var(--purple)}.service-card:nth-child(2) .service-icon{background:#fff1c5;color:#a47700}.service-card:nth-child(3) .service-icon{background:#e2f5e9;color:#278454}.service-card:nth-child(4) .service-icon{background:#fce5ed;color:#bd557a}
+.journey{background:#fff}.step-number{font-family:'Baloo 2';font-size:48px;color:#d8c9f3;font-weight:800;line-height:1}.step{padding:24px 18px}.step h3{font-size:22px;margin:12px 0 8px}.step p{color:var(--muted);line-height:1.7}
+.quote-band{background:var(--green);padding:65px 0;color:#163d2a;position:relative;overflow:hidden}.quote-band:before,.quote-band:after{content:"";position:absolute;width:170px;height:170px;border:2px dashed #ffffff80;border-radius:50%}.quote-band:before{left:-55px;top:-80px}.quote-band:after{right:-45px;bottom:-95px}.quote-band h2{font-size:clamp(2rem,4vw,3.3rem);line-height:1.12}.quote-band p{font-size:17px;max-width:650px;margin:14px auto 0;line-height:1.7}
+.contact{background:#f8f5ff}.contact-panel{background:var(--purple);color:#fff;border-radius:30px;padding:clamp(28px,5vw,55px);position:relative;overflow:hidden}.contact-panel:after{content:"✦";position:absolute;right:30px;top:10px;color:#ffffff20;font-size:150px}.contact-panel h2{font-size:clamp(2.2rem,4vw,3.5rem);line-height:1.08}.contact-panel p{color:#eee7ff;line-height:1.7;font-size:17px}.contact-info{display:flex;gap:12px;align-items:center;margin:14px 0;font-weight:800}.contact-info i{color:var(--yellow);font-size:20px}.footer{background:#29213e;color:#dcd5ea;padding:38px 0 25px}.footer img{width:150px;max-height:60px;object-fit:contain;filter:brightness(0) invert(1)}.footer p{color:#bdb4d0;line-height:1.7}.footer a{color:#fff;text-decoration:none}.footer a:hover{color:var(--yellow)}.footer-bottom{border-top:1px solid #ffffff20;margin-top:28px;padding-top:20px;color:#bdb4d0;font-size:13px}
+@media(max-width:991px){.navbar-collapse{padding:15px 0}.hero{padding:55px 0 100px}.hero-visual{min-height:350px;margin-top:35px}.hero-photo{height:330px;width:320px}.hero-sticker{right:7%}.section{padding:70px 0}.mission-photo{height:370px}}
+@media(max-width:575px){.navbar-brand img{width:145px}.hero h1{font-size:3rem}.hero-copy{font-size:16px}.hero-visual{min-height:310px}.hero-photo{height:290px;width:270px}.hero-sticker{width:88px;height:88px;right:0;top:8px}.hero-sticker span{font-size:11px}.section{padding:60px 0}.mission-photo{height:320px}.mission-note{left:0;bottom:35px}.quote-band{padding:55px 0}}
 </style>
 </head>
 <body>
-<header><a class="logo" href="/" aria-label="Legado que Ensina"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></a></header>
+<nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+ <div class="container">
+  <a class="navbar-brand" href="#inicio" aria-label="Legado que Ensina"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="menu">
+   <ul class="navbar-nav mx-auto align-items-lg-center">
+    <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li><li class="nav-item"><a class="nav-link" href="#sobre">Sobre nós</a></li><li class="nav-item"><a class="nav-link" href="#servicos">Atendimentos</a></li><li class="nav-item"><a class="nav-link" href="#como-funciona">Como funciona</a></li>
+   </ul>
+   <a class="nav-cta mt-3 mt-lg-0" href="https://wa.me/5543920036581" target="_blank" rel="noopener">Fale conosco <i class="bi bi-arrow-up-right ms-1"></i></a>
+  </div>
+ </div>
+</nav>
 <main>
-<section class="message" aria-labelledby="title">
-<div class="rule" aria-hidden="true"></div>
-<h1 id="title">Voltamos logo.</h1>
-<p>Estamos preparando novidades para você. Enquanto isso, o sistema do Legado que Ensina continua disponível pelo acesso abaixo.</p>
-<a class="button" href="https://sistema.legadoqueensina.com.br">Acessar sistema <span aria-hidden="true">↗</span></a>
+<section class="hero" id="inicio">
+ <div class="container"><div class="row align-items-center gy-4">
+  <div class="col-lg-6">
+   <div class="hero-kicker"><i class="bi bi-stars"></i> UM JEITO ESPECIAL DE APRENDER</div>
+   <h1>Cada criança aprende de um <span>jeito único.</span></h1>
+   <p class="hero-copy">Acolhemos cada etapa da aprendizagem com atenção, respeito e estratégias que ajudam a criança a descobrir todo o seu potencial.</p>
+   <div class="d-flex flex-wrap gap-3 mt-4"><a class="btn btn-yellow" href="https://wa.me/5543920036581" target="_blank" rel="noopener">Agende uma conversa <i class="bi bi-arrow-right ms-2"></i></a><a class="btn btn-outline-light" href="#sobre">Conheça o Legado</a></div>
+  </div>
+  <div class="col-lg-6"><div class="hero-visual"><span class="hero-doodle doodle-one">✦</span><img class="hero-photo" src="https://images.unsplash.com/photo-1503454537195-1dc4a7b6a1a1?auto=format&fit=crop&w=1000&q=85" alt="Criança sorrindo durante uma atividade de aprendizagem"><div class="hero-sticker"><span>APRENDER<br>É DESCOBRIR<br>✨</span></div><span class="hero-doodle doodle-two">✳</span></div></div>
+ </div></div>
 </section>
+<section class="section" id="sobre">
+ <div class="container"><div class="row align-items-center gy-5">
+  <div class="col-lg-5"><div class="mission-photo-wrap"><img class="mission-photo" src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=1000&q=85" alt="Crianças explorando e aprendendo juntas"><div class="mission-note"><i class="bi bi-heart-fill me-2"></i>Aprender com confiança</div></div></div>
+  <div class="col-lg-7 ps-lg-5"><span class="eyebrow">Quem somos</span><h2 class="section-title">Mais do que ensinar, queremos <span style="color:var(--purple)">despertar possibilidades.</span></h2><p class="section-copy">O Legado que Ensina é um espaço de acompanhamento psicopedagógico que valoriza a história, o ritmo e as potencialidades de cada criança. Nosso trabalho é construir caminhos para uma aprendizagem mais segura, significativa e cheia de descobertas.</p>
+   <div class="row g-3 mt-3">
+    <div class="col-sm-6"><div class="pillar purple"><div class="pillar-icon" style="background:#d9cafa;color:#5425a8"><i class="bi bi-bullseye"></i></div><h3>Nossa missão</h3><p>Compreender como cada criança aprende e tornar esse caminho mais leve e possível.</p></div></div>
+    <div class="col-sm-6"><div class="pillar green"><div class="pillar-icon" style="background:#c9ebd5;color:#278454"><i class="bi bi-hand-thumbs-up"></i></div><h3>Nosso compromisso</h3><p>Oferecer escuta, cuidado e acompanhamento individualizado em cada etapa.</p></div></div>
+   </div>
+  </div>
+ </div></div>
+</section>
+<section class="section services" id="servicos">
+ <div class="container position-relative"><div class="text-center mx-auto mb-5" style="max-width:700px"><span class="eyebrow">Como podemos ajudar</span><h2 class="section-title">Aprendizagem com sentido, cuidado e propósito.</h2><p class="section-copy">Acompanhamento pensado para as necessidades e possibilidades de cada estudante.</p></div>
+  <div class="row g-4">
+   <div class="col-md-6 col-lg-3"><article class="service-card"><div class="service-icon"><i class="bi bi-search-heart"></i></div><h3>Avaliação psicopedagógica</h3><p>Um olhar atento para compreender o processo de aprendizagem, identificar necessidades e orientar os próximos passos.</p></article></div>
+   <div class="col-md-6 col-lg-3"><article class="service-card"><div class="service-icon"><i class="bi bi-puzzle"></i></div><h3>Intervenção psicopedagógica</h3><p>Estratégias e atividades individualizadas para desenvolver habilidades e superar dificuldades de aprendizagem.</p></article></div>
+   <div class="col-md-6 col-lg-3"><article class="service-card"><div class="service-icon"><i class="bi bi-book-half"></i></div><h3>Leitura e escrita</h3><p>Experiências para fortalecer a alfabetização, a compreensão leitora, a escrita e a relação com as palavras.</p></article></div>
+   <div class="col-md-6 col-lg-3"><article class="service-card"><div class="service-icon"><i class="bi bi-lightbulb"></i></div><h3>Raciocínio lógico</h3><p>Propostas lúdicas e recursos concretos que estimulam o pensamento, a autonomia e a resolução de desafios.</p></article></div>
+  </div>
+ </div>
+</section>
+<section class="section journey" id="como-funciona">
+ <div class="container"><div class="text-center mx-auto mb-5" style="max-width:680px"><span class="eyebrow">Nosso cuidado em cada etapa</span><h2 class="section-title">Um caminho construído em parceria.</h2><p class="section-copy">A família participa e acompanha o processo. Cada conquista importa.</p></div>
+  <div class="row g-4 text-center">
+   <div class="col-md-4"><div class="step"><div class="step-number">01</div><h3>Vamos conversar</h3><p>Ouvimos a família, conhecemos a trajetória da criança e entendemos as principais dúvidas e necessidades.</p></div></div>
+   <div class="col-md-4"><div class="step"><div class="step-number">02</div><h3>Conhecer para planejar</h3><p>Observamos habilidades e desafios para definir objetivos e estratégias adequados a cada estudante.</p></div></div>
+   <div class="col-md-4"><div class="step"><div class="step-number">03</div><h3>Evoluir juntos</h3><p>Realizamos o acompanhamento e compartilhamos orientações para fortalecer a aprendizagem também em casa.</p></div></div>
+  </div>
+ </div>
+</section>
+<section class="quote-band text-center"><div class="container position-relative"><h2>Pequenas conquistas também<br>constroem grandes histórias.</h2><p>Com acolhimento e acompanhamento, cada avanço ganha significado. Estamos aqui para caminhar junto com sua família.</p></div></section>
+<section class="section contact" id="contato"><div class="container"><div class="contact-panel"><div class="row align-items-center gy-4 position-relative" style="z-index:1">
+ <div class="col-lg-7"><span class="eyebrow" style="color:var(--yellow)">Vamos conversar?</span><h2 class="mt-2">O próximo passo da aprendizagem pode começar aqui.</h2><p>Conte para nós o que sua família está buscando. Será um prazer conhecer sua história e explicar como podemos ajudar.</p><a class="btn btn-yellow mt-2" href="https://wa.me/5543920036581" target="_blank" rel="noopener">Conversar pelo WhatsApp <i class="bi bi-whatsapp ms-2"></i></a></div>
+ <div class="col-lg-5"><div class="contact-info"><i class="bi bi-geo-alt-fill"></i><span>Londrina – Paraná</span></div><div class="contact-info"><i class="bi bi-whatsapp"></i><a class="text-white text-decoration-none" href="https://wa.me/5543920036581" target="_blank" rel="noopener">(43) 92003-6581</a></div><div class="contact-info"><i class="bi bi-envelope-fill"></i><a class="text-white text-decoration-none" href="mailto:contact@legadoqueensina.com.br">contact@legadoqueensina.com.br</a></div></div>
+ </div></div></div></section>
 </main>
-<footer>© 2026 Legado que Ensina · Londrina, Paraná</footer>
+<footer class="footer"><div class="container"><div class="row gy-4 align-items-center"><div class="col-md-4"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></div><div class="col-md-5"><p class="mb-0">Aprender hoje, transformar sempre.<br>Um espaço de cuidado e possibilidades para a aprendizagem.</p></div><div class="col-md-3 text-md-end"><a href="#inicio" class="fw-bold">Voltar ao início <i class="bi bi-arrow-up"></i></a></div></div><div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2"><span>© 2026 Legado que Ensina. Todos os direitos reservados.</span><span>Londrina, Paraná</span></div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+document.querySelectorAll('.navbar-nav .nav-link').forEach(link=>link.addEventListener('click',()=>{const menu=document.getElementById('menu');if(menu.classList.contains('show'))bootstrap.Collapse.getOrCreateInstance(menu).hide()}));
+</script>
 </body>
 </html>
