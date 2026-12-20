@@ -114,23 +114,23 @@ body{top:0!important;position:static!important}
 @media(max-width:991px){#language-picker{top:26px!important;left:14px!important;right:auto!important}}
 
 /* Rodapé institucional e acesso rápido ao WhatsApp */
-.site-footer{background:#25163f;color:#ded6eb;padding:58px 0 22px;border-top:4px solid var(--yellow)}
-.site-footer img{display:block;width:190px;max-width:100%;height:86px;object-fit:contain;object-position:left center;background:#fff;padding:9px 12px;border-radius:7px}
-.site-footer p{font-size:12px;color:#c7bdd7;line-height:1.85;margin:0 0 13px}
-.site-footer .footer-tagline{font-size:14px;font-weight:700;color:#fff;margin:18px 0 7px}
-.footer-heading{font-size:14px;font-weight:700;color:#fff;margin:4px 0 20px}
+.site-footer{background:#f6f6f8;color:#393544;padding:58px 0 22px;border-top:1px solid #e9e7ed}
+.site-footer img{display:block;width:190px;max-width:100%;height:86px;object-fit:contain;object-position:left center;background:transparent;padding:0;border-radius:0}
+.site-footer p{font-size:12px;color:#686575;line-height:1.85;margin:0 0 13px}
+.site-footer .footer-tagline{font-size:14px;font-weight:700;color:#30283e;margin:18px 0 7px}
+.footer-heading{font-size:14px;font-weight:700;color:#30283e;margin:4px 0 20px}
 .footer-detail{display:flex;align-items:flex-start;gap:11px}
-.footer-detail i{color:var(--yellow);font-size:16px;flex:0 0 18px;margin-top:1px}
-.site-footer a{color:#fff;text-decoration:none;font-size:12px;overflow-wrap:anywhere}
-.site-footer a:hover{color:var(--yellow)}
+.footer-detail i{color:var(--purple);font-size:16px;flex:0 0 18px;margin-top:1px}
+.site-footer a{color:#51406c;text-decoration:none;font-size:12px;overflow-wrap:anywhere}
+.site-footer a:hover{color:var(--purple)}
 .footer-social{display:flex;gap:10px;margin:16px 0 10px}
-.footer-social span{width:38px;height:38px;display:grid;place-items:center;border:1px solid #ffffff45;border-radius:50%;color:#fff;font-size:17px}
+.footer-social span{width:38px;height:38px;display:grid;place-items:center;border:1px solid #d9d5e0;border-radius:50%;color:#51406c;font-size:17px}
 .footer-social-note{font-size:10px;color:#a99dbd}
-.site-footer .footer-bottom{border-top:1px solid #ffffff25;padding-top:18px;margin-top:34px;font-size:10px;color:#bdb2d0}
+.site-footer .footer-bottom{border-top:1px solid #e2dfe7;padding-top:18px;margin-top:34px;font-size:10px;color:#777382}
 .whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:1300;width:60px;height:60px;display:grid;place-items:center;border-radius:50%;background:#20c765;color:#fff;text-decoration:none;box-shadow:0 7px 24px #0003;font-size:31px;transition:transform .2s,box-shadow .2s}
 .whatsapp-float:hover{color:#fff;transform:translateY(-3px);box-shadow:0 10px 28px #0004}
 @media(max-width:575px){.site-footer{padding:42px 0 20px}.site-footer img{object-position:left}.whatsapp-float{right:16px;bottom:16px;width:56px;height:56px;font-size:29px}}
-.footer-social a{width:38px;height:38px;display:grid;place-items:center;border:1px solid #ffffff45;border-radius:50%;color:#fff;font-size:17px;text-decoration:none;transition:background .2s,border-color .2s,color .2s}.footer-social a:hover{background:var(--yellow);border-color:var(--yellow);color:#25163f}
+.footer-social a{width:38px;height:38px;display:grid;place-items:center;border:1px solid #d9d5e0;border-radius:50%;color:#51406c;font-size:17px;text-decoration:none;transition:background .2s,border-color .2s,color .2s}.footer-social a:hover{background:var(--purple);border-color:var(--purple);color:#fff}
 /* Mockups vetoriais de aparelhos reais */
 .real-device-mockups .real-laptop{width:91%;z-index:1;filter:drop-shadow(0 22px 22px #08051366)}
 .real-device-mockups .real-laptop svg{display:block;width:100%;height:auto}
@@ -139,7 +139,7 @@ body{top:0!important;position:static!important}
 .real-device-mockups .real-phone{right:0;bottom:32px;width:20%;min-width:78px;max-width:116px;padding:0;background:none;border:0;box-shadow:none;transform:rotate(7deg);filter:drop-shadow(0 12px 13px #08051370)}
 .real-device-mockups .real-phone svg{display:block;width:100%;height:auto}
 @media(max-width:575px){.real-device-mockups .real-laptop{width:88%}.real-device-mockups .real-tablet{bottom:43px;width:31%}.real-device-mockups .real-phone{bottom:26px;width:21%;min-width:70px}}
-\n
+
 </style>
 <link rel="icon" type="image/png" href="https://i.imgur.com/06Ajg7l.png">
 <link rel="apple-touch-icon" href="https://i.imgur.com/06Ajg7l.png">
@@ -229,8 +229,8 @@ function chooseSiteLanguage(lang){
 document.querySelectorAll('.language-option').forEach(button=>button.addEventListener('click',()=>chooseSiteLanguage(button.dataset.lang)));
 </script>
 <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-<script>document.getElementById('whatsappContactForm').addEventListener('submit',function(event){event.preventDefault();const name=document.getElementById('contactName').value.trim();const subject=document.getElementById('contactSubject').value;const message=document.getElementById('contactMessage').value.trim();const text='Olá! Meu nome é '+name+'. Tenho interesse em: '+subject+'.'+(message?'\n\nMensagem: '+message:'');window.open('https://wa.me/5543920036581?text='+encodeURIComponent(text),'_blank','noopener');});const siteNav=document.querySelector('.navbar');const updateNav=()=>siteNav.classList.toggle('scrolled',window.scrollY>100);updateNav();window.addEventListener('scroll',updateNav,{passive:true});document.querySelectorAll('.navbar-nav .nav-link').forEach(a=>a.addEventListener('click',()=>{const n=document.getElementById('nav');if(n.classList.contains('show'))bootstrap.Collapse.getOrCreateInstance(n).hide()}));</script>
+<script>document.getElementById('whatsappContactForm').addEventListener('submit',function(event){event.preventDefault();const name=document.getElementById('contactName').value.trim();const subject=document.getElementById('contactSubject').value;const message=document.getElementById('contactMessage').value.trim();const text='Olá! Meu nome é '+name+'. Tenho interesse em: '+subject+'.'+(message?'Mensagem: '+message:'');window.open('https://wa.me/5543920036581?text='+encodeURIComponent(text),'_blank','noopener');});const siteNav=document.querySelector('.navbar');const updateNav=()=>siteNav.classList.toggle('scrolled',window.scrollY>100);updateNav();window.addEventListener('scroll',updateNav,{passive:true});document.querySelectorAll('.navbar-nav .nav-link').forEach(a=>a.addEventListener('click',()=>{const n=document.getElementById('nav');if(n.classList.contains('show'))bootstrap.Collapse.getOrCreateInstance(n).hide()}));</script>
 <script>window.addEventListener('scroll',()=>{const down=window.scrollY>20;document.querySelector('.navbar').classList.toggle('scrolled',down);document.querySelector('.brand-stripe').classList.toggle('scrolled',down)});</script>
 
-\n</body>
+</body>
 </html>
