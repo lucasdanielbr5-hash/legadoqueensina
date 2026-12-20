@@ -109,6 +109,13 @@ body{top:0!important;position:static!important}
 }
 
 
+/* Altura do cabeçalho igual à página inicial */
+.navbar,.navbar.scrolled{box-sizing:border-box;height:76px!important;min-height:76px!important;padding:0!important}
+.navbar .container,.navbar.scrolled .container{box-sizing:border-box;height:76px;min-height:76px!important}
+@media(max-width:991px){
+ .navbar,.navbar.scrolled{height:70px!important;min-height:70px!important;padding:0!important}
+ .navbar .container,.navbar.scrolled .container{height:70px;min-height:70px!important}
+}
 /* Correção definitiva: idiomas à esquerda do menu, sem empurrá-los para a direita */
 .navbar .language-picker{order:0!important;margin:0 22px 0 0!important;flex:0 0 auto!important}
 .navbar .navbar-collapse{order:1!important;flex:1 1 auto;min-width:0}
