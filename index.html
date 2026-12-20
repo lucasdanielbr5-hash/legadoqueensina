@@ -4,43 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#5425A8">
-<meta name="description" content="Legado que Ensina — estamos preparando novidades. Acesse o sistema.">
+<meta name="description" content="Legado que Ensina — voltamos logo. Acesse o sistema.">
 <title>Voltamos logo | Legado que Ensina</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-:root{--purple:#5425a8;--purple-dark:#3e187f;--yellow:#ffd34e;--green:#65b98a;--ink:#29243a;--muted:#706a7e;--cream:#fffaf0}
 html,body{margin:0;min-height:100%;font-family:'Poppins',sans-serif}
-body{min-height:100vh;display:flex;flex-direction:column;background:var(--cream);color:var(--ink);overflow:hidden}
-header{width:min(1160px,calc(100% - 48px));height:104px;margin:auto;display:flex;align-items:center}
-.logo img{display:block;width:178px;max-height:76px;object-fit:contain}
-main{flex:1;display:grid;place-items:center;padding:35px 24px 90px;position:relative;isolation:isolate}
-main:before{content:"";position:absolute;z-index:-1;width:780px;height:780px;border-radius:50%;background:#eee5ff;top:50%;left:50%;transform:translate(-50%,-48%)}
-main:after{content:"";position:absolute;z-index:-1;width:560px;height:560px;border-radius:50%;background:#f8edc7;top:50%;left:50%;transform:translate(-50%,-48%);opacity:.55}
-.message{width:min(690px,100%);text-align:center}
-.mark{width:66px;height:8px;border-radius:20px;background:var(--yellow);margin:0 auto 30px}
-h1{font-size:clamp(43px,8vw,76px);font-weight:800;line-height:1.12;letter-spacing:-.055em;color:var(--purple-dark);margin:0 0 20px}
-p{font-size:16px;line-height:1.9;color:var(--muted);max-width:490px;margin:0 auto 34px;font-weight:400}
-a.button{display:inline-flex;align-items:center;justify-content:center;gap:28px;background:var(--purple);color:white;text-decoration:none;padding:17px 27px;border-radius:50px;font-size:13px;font-weight:700;letter-spacing:.01em;box-shadow:0 6px 0 #35136e;transition:transform .2s,background .2s,box-shadow .2s}
-a.button:hover{background:var(--purple-dark);transform:translateY(-3px);box-shadow:0 9px 0 #35136e}
-a.button span{font-size:21px;line-height:1}
-.spark{position:absolute;color:#e6b92e;font-size:42px}.spark.one{top:19%;left:16%}.spark.two{right:15%;bottom:21%;color:var(--green);font-size:35px}
-footer{padding:22px 24px 28px;text-align:center;font-size:11px;color:#8b8494}
-@media(max-width:600px){header{height:84px}.logo img{width:150px}main{padding:25px 22px 65px}h1{font-size:48px}p{font-size:14px}.spark.one{left:7%;top:14%}.spark.two{right:7%;bottom:15%}main:before{width:540px;height:540px}main:after{width:390px;height:390px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+body{min-height:100vh;background:#5425a8;color:#fff;display:flex;flex-direction:column}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:40px 24px}
+.content{width:min(900px,100%);display:flex;align-items:center;justify-content:center;gap:56px}
+.logo{width:230px;max-width:34%;height:auto;object-fit:contain;flex:0 0 auto}
+.message{max-width:480px}
+h1{font-size:clamp(42px,6vw,64px);line-height:1.12;font-weight:700;letter-spacing:-.04em;margin:0 0 16px;color:#fff}
+p{font-size:15px;line-height:1.8;font-weight:400;color:#eee8fa;margin:0 0 26px}
+.button{display:inline-block;background:#ffd34e;color:#34234f;text-decoration:none;padding:14px 24px;border-radius:4px;font-size:13px;font-weight:700}
+.button:hover{background:#ffe08a;color:#34234f}
+footer{padding:20px 24px;text-align:center;font-size:11px;color:#d5c8ed}
+@media(max-width:600px){main{padding:48px 24px}.content{flex-direction:column;gap:28px;text-align:center}.logo{width:190px;max-width:70%}.message{max-width:420px}h1{font-size:43px}}
 </style>
 </head>
 <body>
-<header><a class="logo" href="/" aria-label="Legado que Ensina"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></a></header>
 <main>
-<span class="spark one" aria-hidden="true">✦</span><span class="spark two" aria-hidden="true">✳</span>
-<section class="message" aria-labelledby="title">
-<div class="mark" aria-hidden="true"></div>
-<h1 id="title">Voltamos logo!</h1>
-<p>Estamos preparando novidades para você. Em breve, nosso site estará de volta. Enquanto isso, o sistema do Legado que Ensina continua disponível pelo acesso abaixo.</p>
-<a class="button" href="https://sistema.legadoqueensina.com.br">Acessar sistema <span aria-hidden="true">→</span></a>
+<section class="content" aria-label="Legado que Ensina">
+<img class="logo" src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina">
+<div class="message">
+<h1>Voltamos logo!</h1>
+<p>Estamos preparando novidades para você. Enquanto isso, o sistema do Legado que Ensina continua disponível pelo acesso abaixo.</p>
+<a class="button" href="https://sistema.legadoqueensina.com.br">Acessar sistema</a>
+</div>
 </section>
 </main>
 <footer>© 2026 Legado que Ensina · Londrina, Paraná</footer>
