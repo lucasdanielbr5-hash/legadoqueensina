@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#2457A6"><meta name="description" content="Legado que Ensina — psicopedagogia, alfabetização e acompanhamento escolar em Londrina.">
 <title>Legado que Ensina | Psicopedagogia e aprendizagem</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
 <style>
 :root{--blue:#2457A6;--blue-dark:#173B70;--yellow:#F4B82D;--coral:#E96B4B;--green:#37A58A;--cream:#F8F3E8;--paper:#fffdf8;--ink:#263d59;--muted:#66788b}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Nunito,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
@@ -25,12 +25,70 @@ footer{background:var(--blue-dark);padding:52px 0 22px;color:white}.footgrid{dis
 @media(max-width:760px){.wrap{width:calc(100% - 36px)}.site-head{height:88px}.brand img{width:150px;max-height:70px}.hero,.hero-inner{min-height:850px}.hero:before{width:390px;height:390px;right:-160px;top:440px}.hero:after{width:260px;height:260px;right:-45px;top:505px}.hero-inner{grid-template-columns:1fr;padding-top:100px}.hero-copy{padding:55px 0 0;text-align:center;margin:auto}.hero h1{font-size:55px}.hero-copy>p{font-size:15px;margin-left:auto;margin-right:auto}.scene{height:340px;margin-top:-5px}.logo-stage{width:290px;height:270px}.intro-grid{grid-template-columns:1fr;gap:0}.intro-item{border:0;border-bottom:1px solid #d9d0c0;padding:14px 3px}.intro-item:last-child{border:0}.section{padding:72px 0}.services{grid-template-columns:1fr;border-bottom:0}.service{border-right:0;border-bottom:1px solid #dedbd2}.service-visual{height:205px}.two-col{grid-template-columns:1fr;gap:38px}.about-image{height:300px;box-shadow:9px 9px 0 var(--coral)}.family-image{height:270px;box-shadow:-9px 9px 0 var(--green)}.steps{grid-template-columns:1fr;gap:22px}.contact .wrap{align-items:flex-start;flex-direction:column}.footgrid{grid-template-columns:1fr 1fr;gap:25px}.footbrand{grid-column:1/-1}.copyright{flex-direction:column;gap:9px}}
 @media(max-width:390px){.hero h1{font-size:48px}.scene{height:310px}.logo-stage{width:255px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+/* Direção visual institucional: editorial, sóbria e acolhedora */
+:root{--blue:#24364B;--blue-dark:#17283B;--yellow:#B96D4D;--coral:#B96D4D;--green:#738477;--cream:#F2EFE9;--paper:#FBFAF7;--ink:#293746;--muted:#68737D}
+body{font-family:'DM Sans',sans-serif;background:var(--paper);color:var(--ink)}
+.site-head{height:104px}.brand img{width:178px;max-height:78px}
+.hero{min-height:690px;background:#24364B;color:#fff}
+.hero:before,.hero:after{display:none}
+.hero-inner{min-height:690px;grid-template-columns:1.12fr .88fr;padding-top:60px}
+.hero-copy{max-width:650px;padding:65px 0}
+.hero h1{font:400 clamp(48px,5.7vw,76px)/1.04 'DM Serif Display',serif;letter-spacing:-.025em;color:#fff;margin-bottom:27px}
+.hero h1 span{color:#D6A58F}
+.hero-copy>p{font-size:16px;line-height:1.9;color:#E0E5E9;font-weight:400;max-width:490px}
+.primary-btn{background:#B96D4D;color:#fff;border-radius:0;padding:17px 23px;font:700 11px 'DM Sans',sans-serif;letter-spacing:.09em}
+.primary-btn:hover{background:#A65C40}
+.scene{height:490px}
+.logo-stage{width:min(420px,94%);height:350px;animation:none;background:#FBFAF7;padding:35px;box-shadow:0 24px 65px #101e2c35}
+.logo-stage:before,.logo-stage:after{display:none}
+.logo-stage img{width:100%;max-height:100%;filter:none}
+.intro{background:#F2EFE9;border-bottom:1px solid #e2ded6;padding:30px 0}
+.intro-item{border-color:#d7d1c8}.intro-item b{font:700 15px 'DM Sans',sans-serif;color:#24364B}.intro-item span{font-size:12px}
+.section{padding:100px 0}
+.section h2,.about-copy h2,.family-copy h2{font:400 clamp(35px,4vw,51px)/1.12 'DM Serif Display',serif;letter-spacing:-.02em;color:#24364B}
+.section-head{margin-bottom:48px}.section-head p{font-size:15px;line-height:1.9}
+.services{border-color:#dedbd4}
+.service{border-color:#dedbd4}
+.service:hover{background:#F2EFE9}
+.service-visual{height:230px;background:#e7e4de!important}
+.service-visual img{filter:saturate(.78);transition:transform .6s,filter .6s}
+.service:hover .service-visual img{filter:saturate(.95)}
+.service-body{padding:27px 25px 32px}
+.service h3{font:400 26px 'DM Serif Display',serif;color:#24364B}
+.service p{font-size:13px;line-height:1.9}
+.service a{color:#A65C40;font-size:10px;letter-spacing:.09em}
+.about{background:#E9E4DC}
+.about-image,.family-image{border:0;box-shadow:none;height:430px}
+.about-image img,.family-image img{filter:saturate(.78)}
+.about-copy p,.family-copy p{font-size:14px;line-height:2;color:#4f5d69}
+.simple-link{border-color:#B96D4D;color:#9D563C;font-size:10px;letter-spacing:.09em}
+.family{background:#FBFAF7}
+.family-copy li{font-size:13px;font-weight:500;border-color:#e5e1da}
+.family-copy li:before{background:#B96D4D;transform:none;width:6px;height:6px}
+.journey{background:#24364B}
+.journey .section-head h2{color:#fff}.journey .section-head p{color:#d7dfe5}
+.step{border-color:#82909c}.step h3{font:400 24px 'DM Serif Display',serif}.step p{font-size:13px;line-height:1.9;color:#d7dfe5}
+.contact{background:#E9E4DC;color:#24364B}
+.contact h2{font:400 clamp(32px,3.5vw,45px)/1.12 'DM Serif Display',serif;color:#24364B}
+.contact p{color:#596672}.contact .primary-btn{background:#24364B;color:#fff}.contact .primary-btn:hover{background:#17283B}
+footer{background:#17283B}
+.footgrid h3{font:700 12px 'DM Sans',sans-serif;letter-spacing:.12em;color:#D6A58F}
+.copyright{color:#aeb9c3}
+@media(max-width:760px){
+ .hero,.hero-inner{min-height:800px}.hero:before,.hero:after{display:none}
+ .hero-inner{grid-template-columns:1fr;padding-top:90px}
+ .hero-copy{padding:45px 0 0}.hero h1{font-size:49px}
+ .scene{height:300px;margin-top:8px}.logo-stage{width:270px;height:230px;padding:25px}
+ .section{padding:70px 0}.about-image,.family-image{height:290px}
+}
+@media(prefers-reduced-motion:reduce){.logo-stage{animation:none}}
 </style>
 </head>
 <body>
 <header class="site-head"><div class="wrap head-inner"><a class="brand" href="#inicio" aria-label="Legado que Ensina"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></a></div></header>
 <main id="inicio">
-<section class="hero"><div class="sun-glow"></div><div class="cloud three"></div><div class="wrap hero-inner"><div class="hero-copy"><h1>Aprender tem <span>muitos caminhos.</span></h1><p>Acompanhamento psicopedagógico individualizado, com escuta, estratégia e respeito ao jeito de aprender de cada estudante.</p><a class="primary-btn" href="https://wa.me/5543920036581">CONHEÇA OS ATENDIMENTOS <b>↗</b></a></div>
+<section class="hero"><div class="sun-glow"></div><div class="cloud three"></div><div class="wrap hero-inner"><div class="hero-copy"><h1>Aprender transforma. <span>O acompanhamento faz diferença.</span></h1><p>Acompanhamento psicopedagógico individualizado, com escuta, estratégia e respeito ao jeito de aprender de cada estudante.</p><a class="primary-btn" href="https://wa.me/5543920036581">CONHEÇA OS ATENDIMENTOS <b>↗</b></a></div>
 <div class="scene" aria-label="Logomarca do Legado que Ensina"><div class="logo-stage"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></div></div></div><div class="cloud one"></div><div class="cloud two"></div></section>
 <section class="intro"><div class="wrap intro-grid"><div class="intro-item"><div><b>Um olhar para cada estudante</b><span>Respeito ao ritmo e à singularidade</span></div></div><div class="intro-item"><div><b>Presença em Londrina</b><span>Atendimentos presenciais</span></div></div><div class="intro-item"><div><b>Família como parceria</b><span>Diálogo em cada etapa do caminho</span></div></div></div></section>
 <section class="section services-section" id="atendimentos"><div class="wrap"><div class="section-head"><h2>Cada descoberta abre um novo caminho.</h2><p>Atendimentos pensados para reconhecer potencialidades e apoiar o desenvolvimento de cada estudante.</p></div><div class="services">
@@ -39,8 +97,8 @@ footer{background:var(--blue-dark);padding:52px 0 22px;color:white}.footgrid{dis
 <article class="service"><div class="service-visual"><img src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=1000&h=700&fit=crop" alt="Materiais de estudo"></div><div class="service-body"><h3>Aulas particulares</h3><p>Acompanhamento dos conteúdos do Ensino Fundamental com atenção ao momento de cada aluno.</p><a href="https://wa.me/5543920036581">CONHEÇA O ATENDIMENTO ↗</a></div></article>
 </div></div></section>
 <section class="section about" id="sobre"><div class="wrap two-col"><div class="about-image"><img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?w=1100&h=1000&fit=crop" alt="Momento de aprendizagem compartilhada"></div><div class="about-copy"><h2>Um espaço onde cada jeito de aprender importa.</h2><p>O Legado que Ensina é um espaço psicopedagógico dedicado a estudantes e famílias. Acreditamos que cada pessoa tem uma forma própria de aprender e que reconhecer esse caminho é o primeiro passo para transformar dificuldades em novas possibilidades.</p><a class="simple-link" href="https://wa.me/5543920036581">CONHEÇA NOSSO TRABALHO ↗</a></div></div></section>
-<section class="section family" id="familias"><div class="wrap two-col"><div class="family-copy"><h2>Essa aventura fica melhor quando caminhamos juntos.</h2><p>O diálogo com a família ajuda a compreender o estudante por inteiro e a construir estratégias que façam sentido em sua rotina.</p><ul><li>Escuta das necessidades e dos objetivos</li><li>Acompanhamento individualizado</li><li>Orientações sobre o processo de aprendizagem</li></ul><a class="simple-link" href="https://wa.me/5543920036581">CONVERSE COM A GENTE ↗</a></div><div class="family-image"><img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=1100&h=850&fit=crop" alt="Criança explorando uma atividade"></div></div></section>
-<section class="section journey"><div class="wrap"><div class="section-head"><h2>Pequenos passos. Grandes descobertas.</h2><p>Cada etapa é pensada com cuidado, respeitando a história e o momento de quem aprende.</p></div><div class="steps"><div class="step"><h3>Ouvir e compreender</h3><p>Uma conversa inicial para conhecer as necessidades, expectativas e história do estudante.</p></div><div class="step"><h3>Planejar e desenvolver</h3><p>Estratégias e atividades construídas de acordo com os objetivos de aprendizagem.</p></div><div class="step"><h3>Celebrar conquistas</h3><p>Um percurso acompanhado de perto, valorizando cada descoberta e cada avanço.</p></div></div></div></section>
+<section class="section family" id="familias"><div class="wrap two-col"><div class="family-copy"><h2>A aprendizagem se fortalece quando caminhamos juntos.</h2><p>O diálogo com a família ajuda a compreender o estudante por inteiro e a construir estratégias que façam sentido em sua rotina.</p><ul><li>Escuta das necessidades e dos objetivos</li><li>Acompanhamento individualizado</li><li>Orientações sobre o processo de aprendizagem</li></ul><a class="simple-link" href="https://wa.me/5543920036581">CONVERSE COM A GENTE ↗</a></div><div class="family-image"><img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=1100&h=850&fit=crop" alt="Criança explorando uma atividade"></div></div></section>
+<section class="section journey"><div class="wrap"><div class="section-head"><h2>Um processo construído com intenção.</h2><p>Cada etapa é pensada com cuidado, respeitando a história e o momento de quem aprende.</p></div><div class="steps"><div class="step"><h3>Ouvir e compreender</h3><p>Uma conversa inicial para conhecer as necessidades, expectativas e história do estudante.</p></div><div class="step"><h3>Planejar e desenvolver</h3><p>Estratégias e atividades construídas de acordo com os objetivos de aprendizagem.</p></div><div class="step"><h3>Celebrar conquistas</h3><p>Um percurso acompanhado de perto, valorizando cada descoberta e cada avanço.</p></div></div></div></section>
 <section class="contact" id="contato"><div class="wrap"><div><h2>Vamos começar uma nova descoberta?</h2><p>Converse com a gente sobre as possibilidades de acompanhamento em Londrina.</p></div><a class="primary-btn" href="https://wa.me/5543920036581">FALE COM O LEGADO <b>↗</b></a></div></section>
 </main>
 <footer><div class="wrap"><div class="footgrid"><div class="footbrand"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"><p>Um espaço psicopedagógico dedicado à aprendizagem, ao desenvolvimento e às possibilidades de cada estudante.</p></div><div><h3>EXPLORE</h3><a href="#sobre">O Legado</a><a href="#atendimentos">Atendimentos</a><a href="#familias">Para famílias</a></div><div><h3>CONTATO</h3><a href="https://wa.me/5543920036581">WhatsApp</a><a href="mailto:contact@legadoqueensina.com.br">contact@legadoqueensina.com.br</a><span>Londrina · Paraná</span></div></div><div class="copyright"><span>© 2026 Legado que Ensina. Todos os direitos reservados.</span><span>Aprender hoje, transformar sempre.</span></div></div></footer>
