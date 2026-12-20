@@ -130,7 +130,17 @@ body{top:0!important;position:static!important}
 .whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:1300;width:60px;height:60px;display:grid;place-items:center;border-radius:50%;background:#20c765;color:#fff;text-decoration:none;box-shadow:0 7px 24px #0003;font-size:31px;transition:transform .2s,box-shadow .2s}
 .whatsapp-float:hover{color:#fff;transform:translateY(-3px);box-shadow:0 10px 28px #0004}
 @media(max-width:575px){.site-footer{padding:42px 0 20px}.site-footer img{object-position:left}.whatsapp-float{right:16px;bottom:16px;width:56px;height:56px;font-size:29px}}
-.footer-social a{width:38px;height:38px;display:grid;place-items:center;border:1px solid #ffffff45;border-radius:50%;color:#fff;font-size:17px;text-decoration:none;transition:background .2s,border-color .2s,color .2s}.footer-social a:hover{background:var(--yellow);border-color:var(--yellow);color:#25163f}</style>
+.footer-social a{width:38px;height:38px;display:grid;place-items:center;border:1px solid #ffffff45;border-radius:50%;color:#fff;font-size:17px;text-decoration:none;transition:background .2s,border-color .2s,color .2s}.footer-social a:hover{background:var(--yellow);border-color:var(--yellow);color:#25163f}
+/* Capturas reais do sistema nas molduras dos dispositivos */
+.device-screen-image{display:block;width:100%;height:100%;object-fit:cover;filter:blur(2.6px);transform:scale(1.025);}
+.device-laptop-screen{overflow:hidden;padding:7px!important;}
+.laptop-screen-image{height:220px;object-position:top center;}
+.device-tablet-screen{overflow:hidden;padding:0!important;height:170px!important;}
+.tablet-screen-image{height:100%;object-position:top center;}
+.device-phone-screen{position:relative;overflow:hidden;padding:0!important;}
+.phone-screen-image{height:100%;object-position:top center;border-radius:12px;}
+@media(max-width:575px){.laptop-screen-image{height:175px}.device-tablet-screen{height:140px!important}}
+</style>
 <link rel="icon" type="image/png" href="https://i.imgur.com/06Ajg7l.png">
 <link rel="apple-touch-icon" href="https://i.imgur.com/06Ajg7l.png">
 </head>
@@ -200,9 +210,9 @@ body{top:0!important;position:static!important}
  <div class="system-install-note"><i class="bi bi-phone" aria-hidden="true"></i><span><strong>Instale direto pelo navegador</strong><small>Adicione um atalho à tela inicial do seu dispositivo, sem precisar baixar na loja.</small></span></div>
 </div></div>
  <div class="col-lg-6"><div class="device-showcase" aria-label="Sistema Legado que Ensina em notebook, tablet e celular">
-<div class="device-laptop"><div class="device-laptop-screen"><div class="device-app"><div class="device-app-head">LEGADO QUE ENSINA <span>● ● ●</span></div><div class="device-app-welcome">Olá, profissional!</div><div class="device-app-grid"><div><small>Alunos ativos</small><strong>12 alunos</strong></div><div><small>Atendimentos hoje</small><strong>04 sessões</strong></div><div><small>Agenda</small><strong>Organizada</strong></div></div><div class="device-app-row"></div><div class="device-app-row short"></div></div></div><div class="device-laptop-base"></div></div>
-<div class="device-tablet"><div class="device-tablet-screen"><div class="device-mini-head">LEGADO QUE ENSINA</div><div class="device-mini-title">Minha agenda</div><div class="device-mini-row"></div><div class="device-mini-row"></div><div class="device-mini-row"></div></div></div>
-<div class="device-phone"><div class="device-phone-screen"><div class="device-phone-notch"></div><div class="device-mini-head">LEGADO</div><div class="device-mini-title">Olá!</div><div class="device-phone-tile">12 alunos ativos</div><div class="device-phone-tile">04 atendimentos</div><div class="device-mini-row"></div></div></div>
+<div class="device-laptop"><div class="device-laptop-screen"><img class="device-screen-image laptop-screen-image" src="https://i.imgur.com/7CBdXEq.png" alt="Prévia desfocada do sistema Legado que Ensina em notebook"></div><div class="device-laptop-base"></div></div>
+<div class="device-tablet"><div class="device-tablet-screen"><img class="device-screen-image tablet-screen-image" src="https://i.imgur.com/mzRGtPy.png" alt="Prévia desfocada do sistema Legado que Ensina em tablet"></div></div>
+<div class="device-phone"><div class="device-phone-screen"><div class="device-phone-notch"></div><img class="device-screen-image phone-screen-image" src="https://i.imgur.com/tRs8BbN.png" alt="Prévia desfocada do sistema Legado que Ensina em celular"></div></div>
 <div class="device-caption">Uma experiência adaptada para notebook, tablet e celular.</div></div></div></div>
  </div></div></section>
 </main>
