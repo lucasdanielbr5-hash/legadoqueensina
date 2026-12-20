@@ -3,20 +3,50 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#171d36">
+<meta name="theme-color" content="#f8f7f3">
 <title>Em manutenção | Legado que Ensina</title>
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#f8f7f3;color:#202640;font-family:Arial,Helvetica,sans-serif;display:grid;place-items:center;padding:28px}.page{width:min(680px,100%);text-align:center;padding:60px 28px}.logo{width:116px;height:116px;object-fit:contain;margin:0 auto 34px}.line{width:42px;height:2px;background:#6678d8;margin:0 auto 25px}.eyebrow{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#68718a;font-weight:700}.title{font-family:Georgia,'Times New Roman',serif;font-size:clamp(43px,8vw,66px);font-weight:400;letter-spacing:-.045em;line-height:1.04;margin:20px 0 18px}.title em{color:#6879d3;font-weight:400}.message{max-width:420px;margin:0 auto;color:#697187;font-size:15px;line-height:1.8}.footer{margin-top:70px;color:#9298a7;font-size:10px;letter-spacing:.08em}.footer strong{display:block;color:#303852;font-size:11px;letter-spacing:.04em;margin-bottom:8px}@media(max-width:480px){.page{padding:40px 8px}.logo{width:100px;height:100px}.footer{margin-top:55px}}
+*{box-sizing:border-box}
+:root{--ink:#202640;--muted:#72798b;--accent:#697bd3;--paper:#f8f7f3}
+body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;display:grid;place-items:center;padding:32px;overflow:hidden}
+main{width:min(980px,100%);min-height:520px;display:grid;grid-template-columns: .92fr 1.08fr;align-items:center;gap:clamp(36px,7vw,92px)}
+.visual{position:relative;display:grid;place-items:center;min-height:390px}
+.orbit{position:absolute;width:min(340px,75vw);aspect-ratio:1;border:1px solid rgba(105,123,211,.19);border-radius:50%;animation:rotate 28s linear infinite}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(105,123,211,.13);border-radius:50%}
+.orbit:before{inset:22px}.orbit:after{inset:48px}
+.orbit-dot{position:absolute;top:12%;left:18%;width:9px;height:9px;background:var(--accent);border-radius:50%;box-shadow:0 0 0 7px rgba(105,123,211,.10)}
+.logo-wrap{position:relative;width:220px;height:220px;display:grid;place-items:center;animation:float 5s ease-in-out infinite}
+.logo{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 16px 20px rgba(32,38,64,.09))}
+.copy{padding:30px 0}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#68718a;font-weight:700}
+.eyebrow:before{content:"";width:30px;height:1px;background:var(--accent)}
+h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(54px,7vw,82px);font-weight:400;letter-spacing:-.055em;line-height:.98;margin:28px 0 24px}
+h1 em{color:var(--accent);font-weight:400}
+.message{max-width:410px;color:var(--muted);font-size:15px;line-height:1.9;margin:0}
+.status{display:flex;align-items:center;gap:10px;margin-top:34px;color:#777f91;font-size:11px;letter-spacing:.04em}
+.pulse{width:7px;height:7px;border-radius:50%;background:#8b9be8;box-shadow:0 0 0 0 rgba(105,123,211,.4);animation:pulse 2s ease-out infinite}
+.footer{margin-top:65px;color:#9298a7;font-size:10px;letter-spacing:.08em}
+.footer strong{display:block;color:#303852;font-size:11px;letter-spacing:.04em;margin-bottom:8px}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes rotate{to{transform:rotate(360deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(105,123,211,.38)}70%{box-shadow:0 0 0 8px rgba(105,123,211,0)}100%{box-shadow:0 0 0 0 rgba(105,123,211,0)}}
+@media(max-width:650px){body{padding:22px;overflow:auto}main{grid-template-columns:1fr;gap:6px;min-height:auto;text-align:center}.visual{min-height:250px}.orbit{width:230px}.logo-wrap{width:150px;height:150px}.copy{padding:8px 0 20px}.eyebrow{justify-content:center}h1{font-size:60px;margin:22px 0 18px}.message{margin:0 auto;font-size:14px}.status{justify-content:center;margin-top:26px}.footer{margin-top:48px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<main class="page">
-<img class="logo" src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina">
-<div class="line"></div>
+<main>
+<section class="visual" aria-label="Logomarca Legado que Ensina">
+<div class="orbit"><span class="orbit-dot"></span></div>
+<div class="logo-wrap"><img class="logo" src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></div>
+</section>
+<section class="copy">
 <div class="eyebrow">Estamos preparando algo especial</div>
-<h1 class="title">Voltamos<br><em>logo.</em></h1>
+<h1>Voltamos<br><em>logo.</em></h1>
 <p class="message">Nosso site está passando por melhorias para receber você ainda melhor. Em breve estaremos de volta.</p>
+<div class="status"><span class="pulse"></span> Em breve, uma nova experiência.</div>
 <div class="footer"><strong>LEGADO QUE ENSINA</strong>Aprender hoje, transformar sempre.</div>
+</section>
 </main>
 </body>
 </html>
