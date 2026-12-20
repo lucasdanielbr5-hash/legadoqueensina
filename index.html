@@ -79,7 +79,8 @@ footer{background:#25163f;color:#d9d0e8;padding:38px 0 22px}footer img{display:b
 
 /* Seletor de idiomas */
 .language-picker{margin-left:18px;flex:none;display:flex;align-items:center;gap:7px}
-.language-picker .language-option{display:grid;place-items:center;width:34px;height:32px;padding:0;border:1px solid #e9e2f2;background:#fff;border-radius:5px;font:500 19px Poppins,sans-serif;line-height:1;cursor:pointer;transition:background .18s,border-color .18s}
+.language-picker .language-option{display:grid;place-items:center;width:38px;height:32px;padding:4px;border:1px solid #e9e2f2;background:#fff;border-radius:5px;cursor:pointer;transition:background .18s,border-color .18s}
+.language-picker .language-option img{display:block;width:24px;height:18px;object-fit:cover;border-radius:2px}
 .language-picker .language-option:hover,.language-picker .language-option:focus-visible{background:#f5f0ff;border-color:var(--purple);outline:none}
 .google-translate-hidden{position:absolute;left:-9999px;top:-9999px}
 @media(max-width:991px){.language-picker{margin:0 0 12px auto;order:2}.navbar .container{align-items:center}.navbar-collapse{order:3!important}}
@@ -116,9 +117,9 @@ body{top:0!important;position:static!important}
  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
  <div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav mx-auto"><li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li><li class="nav-item"><a class="nav-link" href="#proposta">Nossa proposta</a></li><li class="nav-item"><a class="nav-link" href="#atendimento">Atendimento</a></li><li class="nav-item"><a class="nav-link" href="#sistema">Sistema</a></li></ul><a class="nav-contact mt-3 mt-lg-0" href="#contato">Agendar conversa</a></div>
  <div class="language-picker" aria-label="Escolher idioma">
-  <button class="language-option" type="button" data-lang="pt" aria-label="Português" title="Português">🇧🇷</button>
-  <button class="language-option" type="button" data-lang="en" aria-label="English" title="English">🇺🇸</button>
-  <button class="language-option" type="button" data-lang="es" aria-label="Español" title="Español">🇪🇸</button>
+  <button class="language-option" type="button" data-lang="pt" aria-label="Português" title="Português"><img src="https://flagcdn.com/w40/br.png" alt="Brasil"></button>
+  <button class="language-option" type="button" data-lang="en" aria-label="English" title="English"><img src="https://flagcdn.com/w40/us.png" alt="Estados Unidos"></button>
+  <button class="language-option" type="button" data-lang="es" aria-label="Español" title="Español"><img src="https://flagcdn.com/w40/es.png" alt="Espanha"></button>
  </div>
  <div id="google_translate_element" class="google-translate-hidden"></div>
 </nav>
