@@ -139,11 +139,30 @@ body{top:0!important;position:static!important}
 .real-device-mockups .real-phone{right:0;bottom:32px;width:20%;min-width:78px;max-width:116px;padding:0;background:none;border:0;box-shadow:none;transform:rotate(7deg);filter:drop-shadow(0 12px 13px #08051370)}
 .real-device-mockups .real-phone svg{display:block;width:100%;height:auto}
 @media(max-width:575px){.real-device-mockups .real-laptop{width:88%}.real-device-mockups .real-tablet{bottom:43px;width:31%}.real-device-mockups .real-phone{bottom:26px;width:21%;min-width:70px}}
-\n</style>
+\n
+/* Abertura breve da marca — independente de JavaScript */
+.lqe-intro{position:fixed;inset:0;z-index:20000;display:grid;place-items:center;background:#fff;animation:lqeIntroOut .35s ease 1.15s forwards}
+.lqe-intro__inner{display:flex;flex-direction:column;align-items:center;gap:22px;padding:24px;text-align:center}
+.lqe-intro__logo{display:block;width:min(220px,58vw);height:auto;object-fit:contain}
+.lqe-intro__track{width:104px;height:3px;overflow:hidden;border-radius:99px;background:#eee8f8}
+.lqe-intro__progress{display:block;width:42%;height:100%;border-radius:99px;background:#5425a8;animation:lqeIntroProgress .85s ease-in-out infinite alternate}
+@keyframes lqeIntroProgress{from{transform:translateX(-5%)}to{transform:translateX(145%)}}
+@keyframes lqeIntroOut{to{opacity:0;visibility:hidden;pointer-events:none}}
+@media(prefers-reduced-motion:reduce){.lqe-intro{animation-duration:.01ms;animation-delay:.45s}.lqe-intro__progress{animation:none}}
+
+</style>
 <link rel="icon" type="image/png" href="https://i.imgur.com/06Ajg7l.png">
 <link rel="apple-touch-icon" href="https://i.imgur.com/06Ajg7l.png">
 </head>
 <body>
+
+<div class="lqe-intro" aria-label="Legado que Ensina" role="status">
+ <div class="lqe-intro__inner">
+  <img class="lqe-intro__logo" src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina">
+  <span class="lqe-intro__track" aria-hidden="true"><span class="lqe-intro__progress"></span></span>
+ </div>
+</div>
+
 
 <div class="brand-stripe" aria-hidden="true"></div>
 <nav class="navbar navbar-expand-lg sticky-top shadow-sm">
