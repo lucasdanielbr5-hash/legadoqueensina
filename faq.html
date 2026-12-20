@@ -108,6 +108,16 @@ body{top:0!important;position:static!important}
  .navbar-nav{align-items:stretch}
 }
 
+
+/* Correção definitiva: idiomas à esquerda do menu, sem empurrá-los para a direita */
+.navbar .language-picker{order:0!important;margin:0 22px 0 0!important;flex:0 0 auto!important}
+.navbar .navbar-collapse{order:1!important;flex:1 1 auto;min-width:0}
+@media(max-width:991px){
+ .navbar .container{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between}
+ .navbar .language-picker{order:0!important;margin:0 auto 0 0!important}
+ .navbar .navbar-toggler{order:1!important;margin-left:auto}
+ .navbar .navbar-collapse{order:2!important;flex:0 0 100%;width:100%}
+}
 </style>
 </head>
 <body>
