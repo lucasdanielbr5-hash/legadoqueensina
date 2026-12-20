@@ -78,13 +78,9 @@ footer{background:#25163f;color:#d9d0e8;padding:38px 0 22px}footer img{display:b
 @media(max-width:575px){.hero{padding:110px 0 88px}.hero h1{font-size:clamp(35px,10vw,46px)}.hero-logo{width:190px;margin:24px auto 0}.hero-brand-col{justify-content:center}}
 
 /* Seletor de idiomas */
-.language-picker{margin-left:18px;flex:none;position:relative}
-.language-toggle{display:flex;align-items:center;gap:8px;border:1px solid #e9e2f2;background:#fff;color:#413a50;border-radius:5px;padding:9px 12px;font:600 11px Poppins,sans-serif}
-.language-toggle:after{margin-left:2px}
-.language-toggle i{font-size:16px;color:var(--purple)}
-.language-menu{min-width:155px;border:1px solid #eee8f7;box-shadow:0 12px 30px #21123b18;padding:6px}
-.language-option{display:flex;align-items:center;gap:10px;font:500 12px Poppins,sans-serif;padding:9px 10px}
-.language-option span{font-size:17px}
+.language-picker{margin-left:18px;flex:none;display:flex;align-items:center;gap:7px}
+.language-picker .language-option{display:grid;place-items:center;width:34px;height:32px;padding:0;border:1px solid #e9e2f2;background:#fff;border-radius:5px;font:500 19px Poppins,sans-serif;line-height:1;cursor:pointer;transition:background .18s,border-color .18s}
+.language-picker .language-option:hover,.language-picker .language-option:focus-visible{background:#f5f0ff;border-color:var(--purple);outline:none}
 .google-translate-hidden{position:absolute;left:-9999px;top:-9999px}
 @media(max-width:991px){.language-picker{margin:0 0 12px auto;order:2}.navbar .container{align-items:center}.navbar-collapse{order:3!important}}
 
@@ -94,7 +90,7 @@ footer{background:#25163f;color:#d9d0e8;padding:38px 0 22px}footer img{display:b
 .navbar-collapse{order:1;flex:1 1 auto;min-width:0}
 .navbar-nav{align-items:center}
 .navbar-toggler{display:none}
-.language-picker{order:2;margin-left:20px;align-self:center}
+.language-picker{order:2;margin-left:20px;align-self:center;gap:5px}
 .language-toggle{min-height:40px}
 .navbar.scrolled .container{min-height:76px}
 .goog-te-banner-frame,.goog-te-banner-frame.skiptranslate,
@@ -105,7 +101,7 @@ body{top:0!important;position:static!important}
  .navbar .container{min-height:70px;flex-wrap:wrap;justify-content:space-between}
  .navbar,.navbar.scrolled{min-height:70px}
  .navbar-toggler{display:block;order:1;margin-left:0}
- .language-picker{order:2;margin:0 0 0 auto}
+ .language-picker{order:2;margin:0 0 0 auto;gap:5px}
  .navbar-collapse{order:3!important;flex:0 0 100%;width:100%;padding:10px 0}
  .navbar-nav{align-items:stretch}
 }
@@ -121,13 +117,10 @@ body{top:0!important;position:static!important}
  <div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav mx-auto"><li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li><li class="nav-item"><a class="nav-link" href="#proposta">Nossa proposta</a></li><li class="nav-item"><a class="nav-link" href="#atendimento">Atendimento</a></li><li class="nav-item"><a class="nav-link" href="#sistema">Sistema</a></li></ul><a class="nav-contact mt-3 mt-lg-0" href="#contato">Agendar conversa</a></div>
  </div>
 
- <div class="language-picker dropdown">
-  <button class="language-toggle dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Selecionar idioma"><i class="bi bi-globe2"></i><span>Idioma</span></button>
-  <ul class="dropdown-menu dropdown-menu-end language-menu">
-   <li><button class="dropdown-item language-option" type="button" data-lang="pt"><span>🇧🇷</span> Português</button></li>
-   <li><button class="dropdown-item language-option" type="button" data-lang="en"><span>🇺🇸</span> English</button></li>
-   <li><button class="dropdown-item language-option" type="button" data-lang="es"><span>🇪🇸</span> Español</button></li>
-  </ul>
+ <div class="language-picker" aria-label="Escolher idioma">
+  <button class="language-option" type="button" data-lang="pt" aria-label="Português" title="Português">🇧🇷</button>
+  <button class="language-option" type="button" data-lang="en" aria-label="English" title="English">🇺🇸</button>
+  <button class="language-option" type="button" data-lang="es" aria-label="Español" title="Español">🇪🇸</button>
  </div>
  <div id="google_translate_element" class="google-translate-hidden"></div>
 </nav>
