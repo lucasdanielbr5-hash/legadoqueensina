@@ -243,8 +243,9 @@ body{top:0!important;position:static!important}
 }
 
 
-/* Mobile: logomarca centralizada acima do texto, integrada ao destaque */
+/* Proposta mobile: destaque compacto, centralizado e com identidade integrada */
 @media(max-width:575px){
+ .hero{padding:38px 0 44px!important}
  .hero>.container>.row{
   display:flex;flex-direction:column;align-items:center;flex-wrap:nowrap;
   gap:0!important;
@@ -252,20 +253,30 @@ body{top:0!important;position:static!important}
  .hero-brand-col{
   order:0;flex:0 0 auto;width:100%;max-width:100%;
   display:flex;justify-content:center!important;align-items:center;
-  margin:0 0 13px;padding:0;
+  margin:0 0 8px;padding:0;
  }
- .hero-logo{width:clamp(112px,31vw,132px)!important;margin:0!important;transform:none!important}
- .hero-logo img{display:block;width:100%;height:auto}
+ .hero-logo{
+  position:static!important;right:auto!important;top:auto!important;bottom:auto!important;left:auto!important;
+  transform:none!important;width:92px!important;max-width:92px;margin:0!important;
+ }
+ .hero-logo img{display:block;width:100%;height:auto;animation:none!important}
  .hero-copy{
   order:1;flex:0 0 auto;width:100%;min-width:0;
-  padding:0 16px!important;
+  padding:0 18px!important;text-align:center;
  }
- .hero-slides{min-height:0!important}
- .hero-slide h1{font-size:clamp(29px,8vw,36px)!important;line-height:1.13}
- .hero-slide p{font-size:14px;line-height:1.5}
- .hero-actions{gap:8px;flex-wrap:wrap}
- .hero-slide-controls{margin-top:15px}
- .hero{padding:clamp(104px,29vw,126px) 0 46px!important}
+ .hero-slides{min-height:0!important;display:block}
+ .hero-slide h1{
+  max-width:100%;margin:0 auto 14px;
+  font-size:clamp(29px,8vw,35px)!important;line-height:1.12;text-align:center;
+  letter-spacing:-.5px;
+ }
+ .hero-slide p{
+  max-width:390px;margin:0 auto 20px;
+  font-size:14px;line-height:1.55;text-align:center;
+ }
+ .hero-actions{justify-content:center;gap:9px;flex-wrap:wrap}
+ .hero-actions a{font-size:13px;padding:11px 15px}
+ .hero-slide-controls{justify-content:center;margin-top:19px}
 }</style>
 <link rel="icon" type="image/png" href="https://i.imgur.com/06Ajg7l.png">
 <link rel="apple-touch-icon" href="https://i.imgur.com/06Ajg7l.png">
