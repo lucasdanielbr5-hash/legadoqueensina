@@ -149,9 +149,9 @@ body{top:0!important;position:static!important}
 .site-footer .footer-bottom .footer-talent-link::after{content:none!important;display:none!important}
 
 /* Slides do destaque principal */
-.hero-slides{position:relative;min-height:360px;display:flex;align-items:flex-start}
-.hero-slide{display:none;width:100%;animation:hero-slide-in .45s ease both}
-.hero-slide.active{display:block}
+.hero-slides{position:relative;min-height:360px;display:grid;align-items:start}
+.hero-slide{display:block;grid-area:1/1;width:100%;visibility:hidden;pointer-events:none;animation:none}
+.hero-slide.active{visibility:visible;pointer-events:auto;animation:hero-slide-in .45s ease both}
 .hero-slide h1{max-width:760px}
 .hero-slide p{max-width:570px}
 .hero-slide-controls{display:flex;align-items:center;gap:13px;margin-top:22px}
@@ -228,7 +228,7 @@ body{top:0!important;position:static!important}
    <button class="hero-slide-arrow" type="button" data-slide-next aria-label="Próximo slide"><i class="bi bi-chevron-right"></i></button>
   </div>
  </div>
- <div class="col-lg-4 hero-brand-col"><div class="hero-logo"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></div></div>
+ <div class="col-lg-4 hero-brand-col"><div class="hero-logo"><img id="heroBrandLogo" src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></div></div>
 </div></div></section>
 <section class="section" id="proposta"><div class="container"><div class="row intro-grid g-5">
  <div class="col-lg-5"><img class="intro-img" src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=1000&q=85" alt="Crianças descobrindo e aprendendo"></div>
@@ -308,6 +308,11 @@ document.querySelectorAll('.language-option').forEach(button=>button.addEventLis
   current=(index+slides.length)%slides.length;
   const hero=document.querySelector('.hero');
   hero.dataset.theme=current===1?'social':'purple';
+  const brandLogo=document.getElementById('heroBrandLogo');
+  if(brandLogo){
+   brandLogo.src=current===1?'https://i.imgur.com/ZABt2Km.png':'https://i.imgur.com/06Ajg7l.png';
+   brandLogo.alt=current===1?'Legado para Todos':'Legado que Ensina';
+  }
   slides.forEach((slide,i)=>{const active=i===current;slide.classList.toggle('active',active);slide.setAttribute('aria-hidden',String(!active));});
   dots.forEach((dot,i)=>{const active=i===current;dot.classList.toggle('active',active);dot.setAttribute('aria-current',String(active));});
  }
