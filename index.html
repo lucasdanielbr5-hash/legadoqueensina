@@ -462,3 +462,54 @@ document.querySelectorAll('.language-option').forEach(button=>button.addEventLis
 
 </body>
 </html>
+
+/* Correcao definitiva dos slides no mobile: apenas o slide ativo participa do layout */
+@media (max-width: 790px) {
+  .hero-slides {
+    display: block !important;
+    position: relative !important;
+    min-height: 0 !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+  .hero-slide,
+  .hero-slide:not(.active) {
+    display: none !important;
+    visibility: hidden !important;
+    position: static !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    grid-area: auto !important;
+    pointer-events: none !important;
+  }
+  .hero-slide.active {
+    display: block !important;
+    visibility: visible !important;
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    pointer-events: auto !important;
+    animation: hero-slide-in .35s ease both;
+  }
+  .hero-slide.active h1,
+  .hero-slide.active p {
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+  .hero-slide-controls {
+    position: relative !important;
+    width: 100% !important;
+    min-height: 40px;
+  }
+}
+@media (max-width: 390px) {
+  .hero-slide.active h1 {
+    font-size: 28px !important;
+    line-height: 1.14 !important;
+  }
+  .hero-slide.active p {
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+  }
+}
