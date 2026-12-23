@@ -315,6 +315,132 @@ body{top:0!important;position:static!important}
   .hero-slide h1 { font-size:29px !important; }
 }
 
+
+/* Slides mobile: composição própria, sem altura reservada para slides ocultos */
+@media (max-width: 790px) {
+  .hero {
+    padding: 88px 0 54px !important;
+    overflow: hidden;
+  }
+  .hero > .container > .row {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    row-gap: 20px !important;
+  }
+  .hero-copy {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding-inline: 0;
+  }
+  .hero-slides {
+    display: block !important;
+    position: relative !important;
+    width: 100%;
+    min-height: 0 !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+  .hero-slide,
+  .hero-slide:not(.active) {
+    display: none !important;
+    position: static !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    grid-area: auto !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    animation: none !important;
+  }
+  .hero-slide.active {
+    display: block !important;
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    animation: hero-slide-in .3s ease both;
+  }
+  .hero-slide.active h1 {
+    max-width: 100%;
+    margin: 0 0 16px;
+    font-size: clamp(32px, 8.6vw, 43px) !important;
+    line-height: 1.08 !important;
+    letter-spacing: -.04em;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: auto;
+  }
+  .hero-slide.active p {
+    max-width: 100%;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-wrap: break-word;
+  }
+  .hero-slide.active .hero-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    margin-top: 22px;
+  }
+  .hero-slide.active .hero-actions a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 16px;
+    text-align: center;
+    line-height: 1.35;
+    white-space: normal;
+  }
+  .hero-slide-controls {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    min-height: 42px;
+    margin: 20px 0 0 !important;
+  }
+  .hero-slide-arrow {
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+  }
+  .hero-slide-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+  }
+  .hero-brand-col {
+    width: 100%;
+    justify-content: center !important;
+  }
+  .hero-logo {
+    width: min(145px, 38vw) !important;
+    margin: 0 auto !important;
+  }
+}
+@media (max-width: 390px) {
+  .hero { padding-top: 82px !important; }
+  .hero-slide.active h1 {
+    font-size: 30px !important;
+    line-height: 1.1 !important;
+  }
+  .hero-slide.active p {
+    font-size: 13px;
+    line-height: 1.65;
+  }
+  .hero-slide.active .hero-actions { margin-top: 18px; }
+}
+
 </style>
 <link rel="icon" type="image/png" href="https://i.imgur.com/06Ajg7l.png">
 <link rel="apple-touch-icon" href="https://i.imgur.com/06Ajg7l.png">
@@ -462,54 +588,3 @@ document.querySelectorAll('.language-option').forEach(button=>button.addEventLis
 
 </body>
 </html>
-
-/* Correcao definitiva dos slides no mobile: apenas o slide ativo participa do layout */
-@media (max-width: 790px) {
-  .hero-slides {
-    display: block !important;
-    position: relative !important;
-    min-height: 0 !important;
-    height: auto !important;
-    overflow: visible !important;
-  }
-  .hero-slide,
-  .hero-slide:not(.active) {
-    display: none !important;
-    visibility: hidden !important;
-    position: static !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    height: auto !important;
-    grid-area: auto !important;
-    pointer-events: none !important;
-  }
-  .hero-slide.active {
-    display: block !important;
-    visibility: visible !important;
-    position: relative !important;
-    width: 100% !important;
-    height: auto !important;
-    pointer-events: auto !important;
-    animation: hero-slide-in .35s ease both;
-  }
-  .hero-slide.active h1,
-  .hero-slide.active p {
-    overflow-wrap: anywhere;
-    word-break: normal;
-  }
-  .hero-slide-controls {
-    position: relative !important;
-    width: 100% !important;
-    min-height: 40px;
-  }
-}
-@media (max-width: 390px) {
-  .hero-slide.active h1 {
-    font-size: 28px !important;
-    line-height: 1.14 !important;
-  }
-  .hero-slide.active p {
-    font-size: 13px !important;
-    line-height: 1.6 !important;
-  }
-}
