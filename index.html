@@ -373,7 +373,7 @@ body{top:0!important;position:static!important}
     min-height:0!important;
     visibility:visible!important;
     pointer-events:auto!important;
-    animation:hero-slide-in .65s ease both;
+    animation:hero-slide-in 1s ease-in-out both;
   }
   .hero-slide-kicker{
     display:inline-flex!important;
@@ -681,7 +681,7 @@ document.querySelectorAll('.language-option').forEach(button=>button.addEventLis
   slides.forEach((slide,i)=>{const active=i===current;slide.classList.toggle('active',active);slide.setAttribute('aria-hidden',String(!active));});
   dots.forEach((dot,i)=>{const active=i===current;dot.classList.toggle('active',active);dot.setAttribute('aria-current',String(active));});
  }
- function restart(){clearInterval(timer);if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>show(current+1),11000);}
+ function restart(){clearInterval(timer);if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>show(current+1),16000);}
  prev.addEventListener('click',()=>{show(current-1);restart();});
  next.addEventListener('click',()=>{show(current+1);restart();});
  dots.forEach((dot,i)=>dot.addEventListener('click',()=>{show(i);restart();}));
