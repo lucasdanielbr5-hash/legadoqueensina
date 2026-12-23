@@ -220,6 +220,59 @@ main{width:100%;max-width:none;margin:0;padding:0 0 54px}
  .brand-label strong{font-size:10px!important}
  .brand-label span{font-size:8px!important;white-space:normal!important;max-width:112px}
 }
+
+/* Ajuste final do conjunto logomarca + identificação */
+.brand-lockup{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  gap:4px!important;
+}
+.brand-lockup .brand{
+  display:flex!important;
+  align-items:center!important;
+  flex:0 0 auto!important;
+  width:auto!important;
+  margin:0!important;
+  padding:0!important;
+}
+.brand-lockup .brand img{
+  display:block!important;
+  width:165px!important;
+  max-width:165px!important;
+  height:auto!important;
+  max-height:68px!important;
+  object-fit:contain!important;
+  object-position:left center!important;
+}
+.brand-divider{
+  display:block!important;
+  visibility:visible!important;
+  flex:0 0 1px!important;
+  width:1px!important;
+  height:42px!important;
+  margin:0 4px!important;
+  background:#d8d3df!important;
+}
+.brand-label{
+  display:flex!important;
+  flex:0 0 auto!important;
+  flex-direction:column!important;
+  justify-content:center!important;
+  gap:2px!important;
+  margin:0!important;
+  padding:0!important;
+}
+.brand-label strong{font-size:14px!important;line-height:1.25!important}
+.brand-label span{font-size:10px!important;line-height:1.35!important}
+@media(max-width:760px){
+  .brand-lockup{gap:2px!important}
+  .brand-lockup .brand img{width:132px!important;max-width:132px!important;max-height:54px!important}
+  .brand-divider{display:block!important;height:34px!important;margin:0 3px!important}
+  .brand-label strong{font-size:10px!important}
+  .brand-label span{font-size:8px!important;white-space:normal!important;max-width:108px}
+}
+
 </style>
 </head>
 <body>
