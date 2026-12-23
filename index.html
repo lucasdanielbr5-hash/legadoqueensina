@@ -166,6 +166,23 @@ body{top:0!important;position:static!important}
 @media(max-width:575px){.hero-slides{min-height:470px}.hero-slide h1{font-size:clamp(34px,9vw,44px)}.hero-slide-controls{margin-top:18px}}
 @media(prefers-reduced-motion:reduce){.hero-slide{animation:none}}
 
+
+/* Identidade visual própria para o slide do programa social */
+.hero[data-theme="social"]{background:linear-gradient(120deg,#edf7f0 0%,#dcefe2 58%,#d2e9da 100%);color:#302443}
+.hero[data-theme="social"] .eyebrow{color:#347a58}
+.hero[data-theme="social"] h1{color:#34234f}
+.hero[data-theme="social"] h1 span{color:#287650}
+.hero[data-theme="social"] p{color:#514b5d}
+.hero[data-theme="social"] .hero-slide strong{color:#287650}
+.hero[data-theme="social"] .btn-yellow{background:#5425a8;color:#fff}
+.hero[data-theme="social"] .btn-yellow:hover{background:#35166f;color:#fff}
+.hero[data-theme="social"] .btn-ghost{border-color:#5425a8;color:#5425a8}
+.hero[data-theme="social"] .btn-ghost:hover{background:#5425a8;color:#fff}
+.hero[data-theme="social"] .hero-slide-arrow{border-color:#5425a866;color:#5425a8}
+.hero[data-theme="social"] .hero-slide-arrow:hover{background:#5425a812;border-color:#5425a8}
+.hero[data-theme="social"] .hero-slide-dots button{background:#5425a855}
+.hero[data-theme="social"] .hero-slide-dots button.active{background:#5425a8}
+
 </style>
 <link rel="icon" type="image/png" href="https://i.imgur.com/06Ajg7l.png">
 <link rel="apple-touch-icon" href="https://i.imgur.com/06Ajg7l.png">
@@ -288,6 +305,8 @@ document.querySelectorAll('.language-option').forEach(button=>button.addEventLis
  let current=0, timer;
  function show(index){
   current=(index+slides.length)%slides.length;
+  const hero=document.querySelector('.hero');
+  hero.dataset.theme=current===1?'social':'purple';
   slides.forEach((slide,i)=>{const active=i===current;slide.classList.toggle('active',active);slide.setAttribute('aria-hidden',String(!active));});
   dots.forEach((dot,i)=>{const active=i===current;dot.classList.toggle('active',active);dot.setAttribute('aria-current',String(active));});
  }
