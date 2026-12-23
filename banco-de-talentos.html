@@ -279,7 +279,11 @@ main{width:100%;max-width:none;margin:0;padding:0 0 54px}
 <div class="topline"></div><header><div class="head"><div class="brand-lockup"><a class="brand" href="index.html"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></a><div class="brand-divider"></div><div class="brand-label"><strong>Banco de Talentos</strong><span>Conectando profissionais à educação.</span></div></div><nav class="header-social" aria-label="Redes sociais"><a href="https://www.instagram.com/legadoqueensina/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="bi bi-instagram"></i></a><a href="https://www.linkedin.com/company/legado-que-ensina/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin"></i></a><a class="back" href="index.html">Voltar ao site</a></nav></div></header>
 <main>
 <section class="intro"><div class="intro-copy"><span class="eyebrow">Oportunidades futuras</span><h1>Banco de Talentos</h1><p>Faça parte da rede de profissionais do Legado que Ensina. Cadastre suas informações para que possamos conhecer sua formação, experiência e áreas de atuação.</p><div class="notice"><i class="bi bi-info-circle-fill"></i><span><strong>Cadastro para oportunidades futuras.</strong> Este formulário não representa uma vaga aberta. Os perfis serão consultados quando surgir uma necessidade compatível.</span></div></div></section>
-<div class="form-card"><form id="talentForm">
+<div class="form-card"><form id="talentForm" action="https://formsubmit.co/contato@legadoqueensina.com.br" method="POST" accept-charset="UTF-8">
+<input type="hidden" name="_subject" value="Novo cadastro | Banco de Talentos - Legado que Ensina">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://www.legadoqueensina.com.br/cadastro-enviado.html">
+
 <h2 class="section-title"><i class="bi bi-person-vcard"></i> Seus dados</h2>
 <div class="fields">
 <div class="field"><label for="full_name">Nome completo *</label><input id="full_name" name="full_name" required maxlength="140" autocomplete="name" placeholder="Seu nome e sobrenome"></div>
@@ -323,39 +327,26 @@ main{width:100%;max-width:none;margin:0;padding:0 0 54px}
 <script>
 const form=document.getElementById('talentForm'),statusBox=document.getElementById('formStatus'),submitButton=document.getElementById('submitButton');
 function selected(name){return [...form.querySelectorAll('input[name="'+name+'"]:checked')].map(el=>el.value)}
-form.addEventListener('submit',async event=>{
- event.preventDefault();statusBox.className='status';statusBox.textContent='';
- if(document.getElementById('_honey').value)return;
+form.addEventListener('submit',event=>{
+ statusBox.className='status';statusBox.textContent='';
+ if(document.getElementById('_honey').value){event.preventDefault();return}
  const subjectAreas=selected('subject_areas'),schoolLevels=selected('school_levels'),availability=selected('availability');
- if(!subjectAreas.length||!schoolLevels.length||!availability.length){statusBox.className='status error';statusBox.textContent='Selecione pelo menos uma opção em disciplinas, etapas escolares e disponibilidade.';return}
- if(!document.getElementById('privacy_consent').checked)return;
- const payload={
-  _subject:'Novo cadastro | Banco de Talentos - Legado que Ensina',
-  _template:'table',
-  'Nome completo':document.getElementById('full_name').value.trim(),
-  'WhatsApp':document.getElementById('phone').value.trim(),
-  'E-mail':document.getElementById('email').value.trim(),
-  'Cidade':document.getElementById('city').value.trim(),
-  'Formação':document.getElementById('education').value.trim(),
-  'Experiência':document.getElementById('experience').value.trim(),
-  'Disciplinas':subjectAreas.join(', '),
-  'Etapas escolares':schoolLevels.join(', '),
-  'Disponibilidade':availability.join(', '),
-  'Link do currículo':form.curriculum_link.value.trim()||'Não informado',
-  'Informações adicionais':form.additional_info.value.trim()||'Não informado'
- };
- submitButton.disabled=true;submitButton.textContent='Enviando cadastro...';
- try{
-  const response=await fetch('https://formsubmit.co/ajax/contato@legadoqueensina.com.br',{
-   method:'POST',
-   headers:{'Content-Type':'application/json','Accept':'application/json'},
-   body:JSON.stringify(payload)
-  });
-  const result=await response.json().catch(()=>({}));
-  if(!response.ok||result.success===false)throw new Error(result.message||'Falha no serviço de envio');
-  form.reset();statusBox.className='status success';statusBox.textContent='Cadastro enviado! Obrigado pelo interesse em fazer parte do Legado que Ensina. Suas informações foram encaminhadas à nossa equipe.';
- }catch(error){console.error('Falha ao enviar cadastro por e-mail:',error);statusBox.className='status error';statusBox.textContent='Não foi possível encaminhar seu cadastro agora. Tente novamente em alguns instantes ou fale conosco pelo e-mail contato@legadoqueensina.com.br.'}
- finally{submitButton.disabled=false;submitButton.innerHTML='Enviar meu cadastro <i class="bi bi-arrow-right ms-1"></i>'}
+ if(!subjectAreas.length||!schoolLevels.length||!availability.length){
+  event.preventDefault();
+  statusBox.className='status error';
+  statusBox.textContent='Selecione pelo menos uma opção em disciplinas, etapas escolares e disponibilidade.';
+  return;
+ }
+ if(!document.getElementById('privacy_consent').checked){
+  event.preventDefault();
+  statusBox.className='status error';
+  statusBox.textContent='Marque a autorização de uso dos dados para enviar seu cadastro.';
+  return;
+ }
+ submitButton.disabled=true;
+ submitButton.textContent='Encaminhando para o e-mail...';
+ statusBox.className='status';
+ statusBox.textContent='Aguarde, estamos encaminhando seu cadastro com segurança.';
 });
 </script>
 </body></html>
