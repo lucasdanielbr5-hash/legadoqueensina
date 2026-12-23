@@ -175,6 +175,30 @@ body{top:0!important;position:static!important}
  .whatsapp-float{right:14px;bottom:14px;width:52px;height:52px;font-size:27px}
 }
 
+
+/* REFORMULACAO MOBILE — FAQ */
+@media(max-width:991px){
+ .navbar .container,.navbar.scrolled .container{display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:8px!important;padding:8px 14px!important;height:auto!important;min-height:68px!important}
+ .navbar,.navbar.scrolled{height:auto!important;min-height:68px!important}
+ .navbar-brand{display:none!important}
+ .navbar .language-picker,#language-picker{position:static!important;order:0!important;margin:0 auto 0 0!important;transform:none!important}
+ .navbar-toggler{display:block!important;order:1!important;margin-left:auto!important;flex:0 0 42px}
+ .navbar-collapse{order:2!important;flex:0 0 100%!important;width:100%!important;padding:8px 0 12px!important;background:#fff}
+ .navbar-nav{align-items:stretch!important;width:100%}
+ .navbar-nav .nav-link{min-height:46px;display:flex;align-items:center;padding:10px 4px!important;font-size:13px}
+}
+@media(max-width:600px){
+ .hero{padding:42px 0 34px!important}
+ .hero h1{font-size:clamp(29px,8vw,36px)!important;line-height:1.15!important}
+ .hero p{font-size:14px!important;line-height:1.7!important}
+ .section{padding:44px 0!important}
+ .section-head{padding-inline:0!important}
+ .faq-list{grid-template-columns:minmax(0,1fr)!important}
+ .faq-card{padding:20px 0!important}
+ .faq-card h3{font-size:15px!important;line-height:1.45}
+ .faq-card p{font-size:13px!important;line-height:1.75}
+}
+
 </style>
 <script type="application/ld+json">
 {
