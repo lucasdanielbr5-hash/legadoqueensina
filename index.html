@@ -277,7 +277,45 @@ body{top:0!important;position:static!important}
  .hero-actions{justify-content:center;gap:9px;flex-wrap:wrap}
  .hero-actions a{font-size:13px;padding:11px 15px}
  .hero-slide-controls{justify-content:center;margin-top:19px}
-}</style>
+}
+/* REFORMULACAO MOBILE — página inicial */
+@media (max-width: 790px) {
+  .hero { padding:34px 0 42px !important; }
+  .hero>.container>.row { display:flex !important; flex-direction:column !important; align-items:center !important; gap:0 !important; }
+  .hero-brand-col { order:0 !important; display:flex !important; justify-content:center !important; align-items:center !important; width:100% !important; margin:0 0 12px !important; padding:0 !important; }
+  .hero-logo { position:static !important; inset:auto !important; transform:none !important; display:block !important; width:clamp(104px,30vw,132px) !important; max-width:132px !important; height:auto !important; margin:0 auto !important; }
+  .hero-logo img { display:block; width:100%; height:auto; }
+  .hero-copy { order:1 !important; width:100% !important; min-width:0; padding:0 18px !important; text-align:center !important; }
+  .hero-slides { display:block !important; min-height:0 !important; height:auto !important; }
+  .hero-slide { min-width:0; }
+  .hero-slide h1 { max-width:620px; margin:0 auto 14px !important; font-size:clamp(29px,7.8vw,38px) !important; line-height:1.13 !important; letter-spacing:-.55px !important; text-align:center; }
+  .hero-slide p { max-width:520px; margin:0 auto 20px !important; font-size:14px !important; line-height:1.65 !important; text-align:center; }
+  .hero-actions { display:flex !important; flex-direction:column !important; align-items:stretch !important; gap:10px !important; max-width:420px; margin:20px auto 0 !important; }
+  .hero-actions a { width:100% !important; min-height:46px; display:flex; align-items:center; justify-content:center; text-align:center; }
+  .hero-slide-controls { justify-content:center !important; margin-top:18px !important; }
+  .section { padding:48px 0 !important; }
+  .section-head { padding:0 8px; margin-bottom:26px !important; }
+  .section-head h2 { font-size:clamp(26px,7vw,33px) !important; line-height:1.2; }
+  .mini-points, .steps { grid-template-columns:minmax(0,1fr) !important; }
+  .path-grid, .pathways-grid, .cards-grid { grid-template-columns:minmax(0,1fr) !important; }
+  .path-body { padding:20px !important; }
+  .path-body p { min-height:0 !important; }
+  .intro-img, .local-photo { height:auto !important; aspect-ratio:4/3; }
+  .device-showcase { min-height:0 !important; height:auto; padding:18px 8px; }
+  .contact-form-wrap { padding:18px !important; }
+  .contact-form-wrap input, .contact-form-wrap select, .contact-form-wrap textarea { width:100%; min-width:0; font-size:16px; }
+  .cta { padding:38px 0 !important; }
+  .cta .text-md-end { text-align:left !important; margin-top:14px; }
+}
+@media (max-width: 390px) {
+  .hero { padding-top:28px !important; }
+  .hero-brand-col { margin-bottom:9px !important; }
+  .hero-logo { width:100px !important; }
+  .hero-copy { padding-inline:14px !important; }
+  .hero-slide h1 { font-size:29px !important; }
+}
+
+</style>
 <link rel="icon" type="image/png" href="https://i.imgur.com/06Ajg7l.png">
 <link rel="apple-touch-icon" href="https://i.imgur.com/06Ajg7l.png">
 </head>
