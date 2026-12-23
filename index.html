@@ -243,396 +243,63 @@ body{top:0!important;position:static!important}
 }
 
 
-/* Proposta mobile: destaque compacto, centralizado e com identidade integrada */
-@media(max-width:575px){
- .hero{padding:38px 0 44px!important}
- .hero>.container>.row{
-  display:flex;flex-direction:column;align-items:center;flex-wrap:nowrap;
-  gap:0!important;
- }
- .hero-brand-col{
-  order:0;flex:0 0 auto;width:100%;max-width:100%;
-  display:flex;justify-content:center!important;align-items:center;
-  margin:0 0 8px;padding:0;
- }
- .hero-logo{
-  position:static!important;right:auto!important;top:auto!important;bottom:auto!important;left:auto!important;
-  transform:none!important;width:92px!important;max-width:92px;margin:0!important;
- }
- .hero-logo img{display:block;width:100%;height:auto;animation:none!important}
- .hero-copy{
-  order:1;flex:0 0 auto;width:100%;min-width:0;
-  padding:0 18px!important;text-align:center;
- }
- .hero-slides{min-height:0!important;display:block}
- .hero-slide h1{
-  max-width:100%;margin:0 auto 14px;
-  font-size:clamp(29px,8vw,35px)!important;line-height:1.12;text-align:center;
-  letter-spacing:-.5px;
- }
- .hero-slide p{
-  max-width:390px;margin:0 auto 20px;
-  font-size:14px;line-height:1.55;text-align:center;
- }
- .hero-actions{justify-content:center;gap:9px;flex-wrap:wrap}
- .hero-actions a{font-size:13px;padding:11px 15px}
- .hero-slide-controls{justify-content:center;margin-top:19px}
-}
-/* REFORMULACAO MOBILE — página inicial */
-@media (max-width: 790px) {
-  .hero { padding:34px 0 42px !important; }
-  .hero>.container>.row { display:flex !important; flex-direction:column !important; align-items:center !important; gap:0 !important; }
-  .hero-brand-col { order:0 !important; display:flex !important; justify-content:center !important; align-items:center !important; width:100% !important; margin:0 0 12px !important; padding:0 !important; }
-  .hero-logo { position:static !important; inset:auto !important; transform:none !important; display:block !important; width:clamp(104px,30vw,132px) !important; max-width:132px !important; height:auto !important; margin:0 auto !important; }
-  .hero-logo img { display:block; width:100%; height:auto; }
-  .hero-copy { order:1 !important; width:100% !important; min-width:0; padding:0 18px !important; text-align:center !important; }
-  .hero-slides { display:block !important; min-height:0 !important; height:auto !important; }
-  .hero-slide { min-width:0; }
-  .hero-slide h1 { max-width:620px; margin:0 auto 14px !important; font-size:clamp(29px,7.8vw,38px) !important; line-height:1.13 !important; letter-spacing:-.55px !important; text-align:center; }
-  .hero-slide p { max-width:520px; margin:0 auto 20px !important; font-size:14px !important; line-height:1.65 !important; text-align:center; }
-  .hero-actions { display:flex !important; flex-direction:column !important; align-items:stretch !important; gap:10px !important; max-width:420px; margin:20px auto 0 !important; }
-  .hero-actions a { width:100% !important; min-height:46px; display:flex; align-items:center; justify-content:center; text-align:center; }
-  .hero-slide-controls { justify-content:center !important; margin-top:18px !important; }
-  .section { padding:48px 0 !important; }
-  .section-head { padding:0 8px; margin-bottom:26px !important; }
-  .section-head h2 { font-size:clamp(26px,7vw,33px) !important; line-height:1.2; }
-  .mini-points, .steps { grid-template-columns:minmax(0,1fr) !important; }
-  .path-grid, .pathways-grid, .cards-grid { grid-template-columns:minmax(0,1fr) !important; }
-  .path-body { padding:20px !important; }
-  .path-body p { min-height:0 !important; }
-  .intro-img, .local-photo { height:auto !important; aspect-ratio:4/3; }
-  .device-showcase { min-height:0 !important; height:auto; padding:18px 8px; }
-  .contact-form-wrap { padding:18px !important; }
-  .contact-form-wrap input, .contact-form-wrap select, .contact-form-wrap textarea { width:100%; min-width:0; font-size:16px; }
-  .cta { padding:38px 0 !important; }
-  .cta .text-md-end { text-align:left !important; margin-top:14px; }
-}
-@media (max-width: 390px) {
-  .hero { padding-top:28px !important; }
-  .hero-brand-col { margin-bottom:9px !important; }
-  .hero-logo { width:100px !important; }
-  .hero-copy { padding-inline:14px !important; }
-  .hero-slide h1 { font-size:29px !important; }
-}
 
-
-/* Slides mobile: composição própria, sem altura reservada para slides ocultos */
-@media (max-width: 790px) {
-  .hero {
-    padding: 88px 0 54px !important;
-    overflow: hidden;
-  }
-  .hero > .container > .row {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    row-gap: 20px !important;
-  }
-  .hero-copy {
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-    padding-inline: 0;
-  }
-  .hero-slides {
-    display: block !important;
-    position: relative !important;
-    width: 100%;
-    min-height: 0 !important;
-    height: auto !important;
-    overflow: visible !important;
-  }
-  .hero-slide,
-  .hero-slide:not(.active) {
-    display: none !important;
-    position: static !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    height: auto !important;
-    min-height: 0 !important;
-    grid-area: auto !important;
-    visibility: hidden !important;
-    pointer-events: none !important;
-    animation: none !important;
-  }
-  .hero-slide.active {
-    display: block !important;
-    position: relative !important;
-    width: 100% !important;
-    height: auto !important;
-    min-height: 0 !important;
-    visibility: visible !important;
-    pointer-events: auto !important;
-    animation: hero-slide-in .3s ease both;
-  }
-  .hero-slide.active h1 {
-    max-width: 100%;
-    margin: 0 0 16px;
-    font-size: clamp(32px, 8.6vw, 43px) !important;
-    line-height: 1.08 !important;
-    letter-spacing: -.04em;
-    overflow-wrap: normal;
-    word-break: normal;
-    hyphens: auto;
-  }
-  .hero-slide.active p {
-    max-width: 100%;
-    margin: 0;
-    font-size: 14px;
-    line-height: 1.7;
-    overflow-wrap: break-word;
-  }
-  .hero-slide.active .hero-actions {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 10px;
-    margin-top: 22px;
-  }
-  .hero-slide.active .hero-actions a {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    min-height: 48px;
-    padding: 12px 16px;
-    text-align: center;
-    line-height: 1.35;
-    white-space: normal;
-  }
-  .hero-slide-controls {
-    display: flex !important;
-    justify-content: center;
-    align-items: center;
-    gap: 16px;
-    width: 100%;
-    min-height: 42px;
-    margin: 20px 0 0 !important;
-  }
-  .hero-slide-arrow {
-    flex: 0 0 38px;
-    width: 38px;
-    height: 38px;
-  }
-  .hero-slide-dots {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 9px;
-  }
-  .hero-brand-col {
-    width: 100%;
-    justify-content: center !important;
-  }
-  .hero-logo {
-    width: min(145px, 38vw) !important;
-    margin: 0 auto !important;
-  }
+/* EXPERIÊNCIA MOBILE — apresentação vertical independente do desktop */
+@media (max-width:790px) {
+  .hero{position:relative;isolation:isolate;overflow:hidden;padding:112px 0 52px!important;color:#302342!important;background:linear-gradient(180deg,#f1ebfb 0%,#faf8fd 48%,#fff 100%)!important}
+  .hero:before{display:block!important;inset:0!important;z-index:-1!important;filter:none!important;transform:none!important;background:radial-gradient(ellipse 75% 30% at 50% 0%,rgba(120,83,184,.13),transparent 100%)!important}
+  .hero:after{display:none!important}
+  .hero[data-theme="social"]{color:#263c32!important;background:linear-gradient(180deg,#e9f4ec 0%,#f6faf7 48%,#fff 100%)!important}
+  .hero[data-theme="social"]:before{background:radial-gradient(ellipse 75% 30% at 50% 0%,rgba(83,157,112,.16),transparent 100%)!important}
+  .hero>.container{position:relative;z-index:1}
+  .hero>.container>.row{display:flex!important;flex-direction:column!important;align-items:center!important;gap:0!important;margin:0!important}
+  .hero-brand-col{order:0!important;display:flex!important;flex:0 0 auto!important;align-items:center!important;justify-content:center!important;width:100%!important;max-width:100%!important;margin:0 0 17px!important;padding:0!important}
+  .hero-logo{position:static!important;inset:auto!important;display:block!important;width:124px!important;max-width:124px!important;height:auto!important;margin:0 auto!important;transform:none!important;pointer-events:none}
+  .hero-logo img{display:block;width:100%;height:auto;animation:none!important;object-fit:contain}
+  .hero-copy{order:1!important;flex:0 0 auto!important;width:100%!important;max-width:100%!important;min-width:0!important;padding:0 14px!important;text-align:center!important}
+  .hero-slides{display:block!important;position:relative!important;width:100%!important;height:auto!important;min-height:0!important;overflow:visible!important}
+  .hero-slide,.hero-slide:not(.active){display:none!important;position:static!important;width:100%!important;min-width:0!important;height:auto!important;min-height:0!important;visibility:hidden!important;pointer-events:none!important;animation:none!important}
+  .hero-slide.active{display:block!important;position:relative!important;width:100%!important;height:auto!important;min-height:0!important;visibility:visible!important;pointer-events:auto!important;animation:hero-slide-in .32s ease both}
+  .hero-slide-kicker{display:inline-flex;align-items:center;justify-content:center;min-height:26px;margin:0 0 13px;padding:5px 11px;border:1px solid rgba(84,37,168,.16);border-radius:999px;color:#5425a8;background:rgba(255,255,255,.72);font-size:9px;font-weight:700;letter-spacing:.13em;line-height:1.2;text-transform:uppercase}
+  .hero[data-theme="social"] .hero-slide-kicker{color:#287650;border-color:rgba(40,118,80,.18)}
+  .hero-slide.active h1{max-width:510px!important;margin:0 auto 15px!important;color:#302342!important;font-size:clamp(31px,7.7vw,39px)!important;font-weight:700!important;line-height:1.14!important;letter-spacing:-.045em!important;text-align:center!important;overflow-wrap:normal;word-break:normal;hyphens:auto}
+  .hero-slide.active h1 span{color:#5425a8!important}
+  .hero[data-theme="social"] .hero-slide.active h1 span{color:#287650!important}
+  .hero-slide.active p{max-width:450px!important;margin:0 auto!important;color:#625b6d!important;font-size:14px!important;line-height:1.75!important;text-align:center!important}
+  .hero[data-theme="social"] .hero-slide.active p{color:#52635a!important}
+  .hero-slide.active .hero-actions{display:flex!important;flex-direction:column!important;align-items:center!important;gap:9px!important;width:100%!important;max-width:350px!important;margin:22px auto 0!important}
+  .hero-slide.active .hero-actions a{display:flex!important;align-items:center;justify-content:center;width:100%!important;min-height:48px;padding:12px 17px!important;border-radius:8px;font-size:12px;font-weight:700;line-height:1.35;text-align:center;white-space:normal}
+  .hero-slide.active .btn-yellow{color:#fff!important;background:#5425a8!important;border:1px solid #5425a8!important}
+  .hero-slide.active .btn-ghost{color:#5425a8!important;background:transparent!important;border:1px solid rgba(84,37,168,.26)!important}
+  .hero[data-theme="social"] .hero-slide.active .btn-yellow{color:#fff!important;background:#287650!important;border-color:#287650!important}
+  .hero[data-theme="social"] .hero-slide.active .btn-ghost{color:#287650!important;border-color:rgba(40,118,80,.28)!important}
+  .hero-slide-controls{display:flex!important;justify-content:center!important;align-items:center!important;width:100%!important;min-height:42px;margin:25px 0 0!important}
+  .hero-slide-arrow{display:none!important}
+  .hero-slide-dots{display:flex!important;align-items:center;justify-content:center;gap:5px!important;width:min(100%,350px);padding:5px;border:1px solid #e8e2ef;border-radius:999px;background:rgba(255,255,255,.82)}
+  .hero-slide-dots button,.hero-slide-dots button.active{display:flex!important;flex:1 1 50%;align-items:center;justify-content:center;width:auto!important;height:36px!important;padding:0 10px!important;border:0!important;border-radius:999px!important;background:transparent!important;color:#71697c!important;font:600 10px/1.2 'Poppins',sans-serif!important;white-space:nowrap;cursor:pointer}
+  .hero-slide-dots button:after{content:"Atendimento"}
+  .hero-slide-dots button:nth-child(2):after{content:"Legado para Todos"}
+  .hero-slide-dots button.active{color:#fff!important;background:#5425a8!important}
+  .hero[data-theme="social"] .hero-slide-dots button.active{background:#287650!important}
+  .section{padding:48px 0!important}
+  .section-head{padding:0 8px;margin-bottom:26px!important}
+  .section-head h2{font-size:clamp(26px,7vw,33px)!important;line-height:1.2}
+  .mini-points,.steps{grid-template-columns:minmax(0,1fr)!important}
+  .path-body{padding:20px!important}.path-body p{min-height:0!important}
+  .intro-img,.local-photo{height:auto!important;aspect-ratio:4/3}
+  .device-showcase{min-height:0!important;height:auto;padding:18px 8px}
+  .contact-form-wrap{padding:18px!important}
+  .contact-form-wrap input,.contact-form-wrap select,.contact-form-wrap textarea{width:100%;min-width:0;font-size:16px}
+  .cta{padding:38px 0!important}.cta .text-md-end{text-align:left!important;margin-top:14px}
 }
-@media (max-width: 390px) {
-  .hero { padding-top: 82px !important; }
-  .hero-slide.active h1 {
-    font-size: 30px !important;
-    line-height: 1.1 !important;
-  }
-  .hero-slide.active p {
-    font-size: 13px;
-    line-height: 1.65;
-  }
-  .hero-slide.active .hero-actions { margin-top: 18px; }
-}
-
-
-/* NOVA EXPERIÊNCIA MOBILE DOS SLIDES — composição independente do desktop */
-@media (max-width: 790px) {
-  .hero {
-    padding: 88px 0 58px !important;
-    overflow: hidden;
-    background: #5425a8 !important;
-  }
-  .hero[data-theme="social"] {
-    background: #287650 !important;
-  }
-  .hero > .container > .row {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: stretch !important;
-    gap: 0 !important;
-    margin: 0 !important;
-    padding: 22px 18px 20px !important;
-    background: #fff;
-    border: 1px solid rgba(255,255,255,.42);
-    border-radius: 22px;
-    box-shadow: 0 18px 48px rgba(25,12,55,.18);
-  }
-  .hero-brand-col {
-    order: 0 !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    width: 100% !important;
-    margin: 0 0 18px !important;
-    padding: 0 !important;
-  }
-  .hero-logo {
-    position: static !important;
-    inset: auto !important;
-    transform: none !important;
-    display: block !important;
-    width: 112px !important;
-    max-width: 112px !important;
-    margin: 0 auto !important;
-  }
-  .hero-logo img {
-    display: block;
-    width: 100%;
-    height: auto;
-    animation: none !important;
-  }
-  .hero-copy {
-    order: 1 !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    min-width: 0 !important;
-    padding: 0 !important;
-    text-align: left !important;
-  }
-  .hero-slides {
-    display: block !important;
-    position: relative !important;
-    width: 100% !important;
-    height: auto !important;
-    min-height: 0 !important;
-    overflow: visible !important;
-  }
-  .hero-slide,
-  .hero-slide:not(.active) {
-    display: none !important;
-    position: static !important;
-    width: 100% !important;
-    height: auto !important;
-    min-height: 0 !important;
-    visibility: hidden !important;
-    pointer-events: none !important;
-    animation: none !important;
-  }
-  .hero-slide.active {
-    display: block !important;
-    position: relative !important;
-    width: 100% !important;
-    height: auto !important;
-    min-height: 0 !important;
-    visibility: visible !important;
-    pointer-events: auto !important;
-    animation: hero-slide-in .28s ease both;
-  }
-  .hero-slide.active .eyebrow {
-    display: block;
-    margin: 0 0 10px;
-    color: #5425a8 !important;
-    font-size: 10px;
-    letter-spacing: .14em;
-  }
-  .hero-slide.active h1 {
-    max-width: 100% !important;
-    margin: 0 0 14px !important;
-    color: #302342 !important;
-    font-size: clamp(30px, 7.8vw, 39px) !important;
-    line-height: 1.12 !important;
-    letter-spacing: -.045em !important;
-    text-align: left !important;
-    overflow-wrap: normal;
-    word-break: normal;
-    hyphens: auto;
-  }
-  .hero-slide.active h1 span {
-    color: #5425a8 !important;
-  }
-  .hero-slide.active p {
-    max-width: 100% !important;
-    margin: 0 !important;
-    color: #625b6d !important;
-    font-size: 14px !important;
-    line-height: 1.72 !important;
-    text-align: left !important;
-  }
-  .hero[data-theme="social"] .hero-slide.active h1 span {
-    color: #287650 !important;
-  }
-  .hero[data-theme="social"] .hero-slide.active .eyebrow {
-    color: #287650 !important;
-  }
-  .hero-slide.active .hero-actions {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    gap: 9px !important;
-    max-width: none !important;
-    margin: 20px 0 0 !important;
-  }
-  .hero-slide.active .hero-actions a {
-    display: flex !important;
-    align-items: center;
-    justify-content: center;
-    width: 100% !important;
-    min-height: 48px;
-    padding: 12px 16px !important;
-    border-radius: 7px;
-    font-size: 12px;
-    line-height: 1.35;
-    text-align: center;
-    white-space: normal;
-  }
-  .hero-slide.active .btn-yellow {
-    background: #5425a8 !important;
-    color: #fff !important;
-  }
-  .hero-slide.active .btn-ghost {
-    border: 1px solid #d9d2e5 !important;
-    color: #5425a8 !important;
-    background: #fff !important;
-  }
-  .hero-slide-controls {
-    display: flex !important;
-    justify-content: center !important;
-    align-items: center;
-    gap: 15px !important;
-    width: 100%;
-    min-height: 38px;
-    margin: 18px 0 0 !important;
-  }
-  .hero-slide-arrow {
-    flex: 0 0 36px;
-    width: 36px !important;
-    height: 36px !important;
-    border: 1px solid #d9d2e5 !important;
-    color: #5425a8 !important;
-    background: #fff !important;
-  }
-  .hero-slide-dots {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-  }
-  .hero-slide-dots button {
-    background: #c9c1d5 !important;
-  }
-  .hero-slide-dots button.active {
-    background: #5425a8 !important;
-  }
-  .hero[data-theme="social"] .hero-slide-dots button.active {
-    background: #287650 !important;
-  }
-  .hero:after {
-    display: none !important;
-  }
-}
-@media (max-width: 390px) {
-  .hero { padding: 80px 0 48px !important; }
-  .hero > .container > .row { padding: 18px 15px 16px !important; border-radius: 19px; }
-  .hero-brand-col { margin-bottom: 14px !important; }
-  .hero-logo { width: 102px !important; max-width: 102px !important; }
-  .hero-slide.active h1 { font-size: 29px !important; }
-  .hero-slide.active p { font-size: 13px !important; }
+@media (max-width:390px){
+  .hero{padding-top:104px!important}
+  .hero-brand-col{margin-bottom:14px!important}
+  .hero-logo{width:112px!important;max-width:112px!important}
+  .hero-slide.active h1{font-size:29px!important}
+  .hero-slide.active p{font-size:13px!important}
+  .hero-slide.active .hero-actions{margin-top:18px!important}
+  .hero-slide-dots button,.hero-slide-dots button.active{font-size:9px!important}
 }
 
 </style>
@@ -658,12 +325,14 @@ body{top:0!important;position:static!important}
  <div class="col-lg-8 hero-copy">
   <div class="hero-slides" aria-live="polite">
    <article class="hero-slide active" data-hero-slide="0">
+    <span class="hero-slide-kicker">Acompanhamento psicopedagógico</span>
     
     <h1>Aprender no seu tempo. <span>Avançar com confiança.</span></h1>
     <p>Acompanhamento psicopedagógico individualizado para crianças, com respeito ao ritmo, às habilidades e à história de cada uma.</p>
     <div class="hero-actions"><a class="btn-yellow" href="#atendimento">Conheça o atendimento</a><a class="btn-ghost" href="#como-funciona">Como funciona</a></div>
    </article>
    <article class="hero-slide" data-hero-slide="1" aria-hidden="true">
+    <span class="hero-slide-kicker">Programa Legado para Todos</span>
     
     <h1>Nenhuma criança deve ter seu aprendizado e futuro <span>limitados por condições financeiras.</span></h1>
     <p>Oferecemos os mesmos planos de acompanhamento psicopedagógico do Legado que Ensina com <strong>50% de redução no valor</strong> para famílias de baixa renda.</p>
