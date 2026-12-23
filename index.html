@@ -184,6 +184,64 @@ body{top:0!important;position:static!important}
 .hero[data-theme="social"] .hero-slide-dots button.active{background:#5425a8}
 
 .footer-brand-logos{display:flex;align-items:center;justify-content:flex-start;gap:8px;width:max-content;max-width:100%;min-width:0}.footer-brand-logos img{display:block;width:140px!important;max-width:calc(50vw - 24px)!important;height:68px!important;object-fit:contain;object-position:center;background:transparent;padding:0;border:0;border-radius:0;flex:0 1 140px!important}@media(max-width:600px){.footer-brand-logos{gap:6px}.footer-brand-logos img{width:112px!important;max-width:calc(50vw - 20px)!important;height:58px!important;flex-basis:112px!important}}
+
+/* Mobile first: cabeçalho sem sobreposição e hero dimensionado pelo conteúdo */
+@media(max-width:991px){
+ .navbar,.navbar.scrolled{height:auto!important;min-height:68px!important;padding:0!important}
+ .navbar .container,.navbar.scrolled .container{height:auto!important;min-height:68px!important;display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:8px!important;padding-top:8px;padding-bottom:8px}
+ .navbar-brand{display:none!important}
+ #language-picker{position:static!important;inset:auto!important;transform:none!important;order:0!important;margin:0 auto 0 0!important;display:flex!important;gap:5px!important;z-index:2!important}
+ #language-picker .language-option{width:34px!important;height:30px!important;flex:0 0 34px!important}
+ .navbar-toggler{display:block!important;order:1!important;margin:0 0 0 auto!important;flex:0 0 42px}
+ .navbar-collapse,.navbar.scrolled .navbar-collapse{order:2!important;flex:0 0 100%!important;width:100%!important;min-width:0!important;padding:8px 0 12px!important;background:#fff}
+ .navbar-nav{align-items:stretch!important;width:100%}
+ .navbar-nav .nav-link{display:flex;align-items:center;min-height:44px;padding:10px 4px!important;border-bottom:1px solid #eee9f5;font-size:13px}
+ .navbar-collapse .nav-contact{display:block;text-align:center;margin:12px 0 2px!important;padding:13px 16px}
+ .hero{padding:82px 0 42px!important}
+ .hero>.container>.row{row-gap:12px!important}
+ .hero-copy{width:100%;min-width:0}
+ .hero-slides{min-height:0!important;height:auto;display:grid;align-items:start}
+ .hero-slide{min-width:0;max-width:100%}
+ .hero-slide h1{font-size:clamp(32px,8.5vw,42px)!important;line-height:1.12;letter-spacing:-.035em;overflow-wrap:break-word}
+ .hero-slide p{font-size:13px;line-height:1.75;max-width:100%}
+ .hero-actions{display:flex;flex-direction:column;align-items:stretch;gap:10px;margin-top:20px}
+ .hero-actions a{width:100%;text-align:center;padding:13px 14px}
+ .hero-slide-controls{margin-top:16px}
+ .hero-brand-col{width:100%;justify-content:center}
+ .hero-logo{width:min(170px,55vw)!important;margin:10px auto 0!important}
+ .section{padding:54px 0}
+ .section-head{margin-bottom:28px;padding-inline:4px}
+ .section-head h2,.intro-copy h2,.local h2,.digital h2{font-size:clamp(27px,7.5vw,35px);line-height:1.18}
+ .intro-img{height:290px;border-radius:8px 60px 8px 8px}
+ .mini-points{grid-template-columns:1fr;gap:12px}
+ .path-body{padding:21px}
+ .path-body h3{font-size:21px}
+ .path-body p{min-height:0}
+ .steps{grid-template-columns:1fr;gap:22px}
+ .step{padding-top:16px}
+ .local-photo{height:270px}
+ .device-showcase{min-height:290px;max-width:100%;overflow:hidden}
+ .contact-form-wrap{padding:18px}
+ .contact-submit{width:100%;white-space:normal}
+ .cta{padding:42px 0}
+ .cta .text-md-end{text-align:left!important;margin-top:20px}
+ .site-footer{padding:40px 0 20px}
+ .site-footer .row>div{min-width:0}
+ .footer-brand-logos{max-width:100%;flex-wrap:nowrap}
+ .whatsapp-float{right:14px;bottom:14px;width:52px;height:52px;font-size:27px}
+}
+@media(max-width:575px){
+ .hero{padding-top:78px!important}
+ .hero-slides{min-height:0!important}
+ .hero-slide h1{font-size:clamp(30px,8.7vw,38px)!important}
+ .hero-logo{width:150px!important}
+ .section{padding:46px 0}
+ .section-head h2{font-size:29px}
+ .path-body{padding:18px}
+ .device-showcase{min-height:260px}
+ .footer-brand-logos img{width:108px!important;max-width:calc(50vw - 20px)!important}
+}
+
 </style>
 <link rel="icon" type="image/png" href="https://i.imgur.com/06Ajg7l.png">
 <link rel="apple-touch-icon" href="https://i.imgur.com/06Ajg7l.png">
