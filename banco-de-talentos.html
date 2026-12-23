@@ -188,6 +188,23 @@ main{width:100%;max-width:none;margin:0;padding:0 0 54px}
 .brand-divider{margin-left:0;margin-right:0}
 @media(max-width:760px){.brand-lockup{gap:9px}}
 
+
+/* Cabeçalho compacto: marca e identificação lado a lado */
+.head{justify-content:space-between}
+.brand-lockup{display:flex!important;align-items:center!important;gap:8px!important;width:auto!important;flex:0 1 auto!important}
+.brand-lockup .brand{display:block!important;width:auto!important;flex:0 0 auto!important;margin:0!important;padding:0!important}
+.brand-lockup .brand img{width:190px!important;max-width:190px!important;height:auto!important;max-height:72px!important;object-fit:contain!important}
+.brand-divider{margin:0!important;width:1px!important;height:42px!important;flex:0 0 1px!important}
+.brand-label{margin:0!important;padding:0!important;flex:0 0 auto!important}
+.brand-label strong{font-size:14px!important}
+.brand-label span{font-size:10px!important}
+@media(max-width:760px){
+ .brand-lockup{gap:6px!important}
+ .brand-lockup .brand img{width:150px!important;max-width:150px!important;max-height:58px!important}
+ .brand-divider{height:34px!important}
+ .brand-label strong{font-size:10px!important}
+ .brand-label span{font-size:8px!important;max-width:105px}
+}
 </style>
 </head>
 <body>
