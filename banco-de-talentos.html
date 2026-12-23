@@ -331,6 +331,36 @@ main{width:100%;max-width:none;margin:0;padding:0 0 54px}
 
 
 .footer-brand-logos{display:flex;align-items:center;justify-content:flex-start;gap:8px;width:max-content;max-width:100%;min-width:0}.footer-brand-logos img{display:block;width:140px!important;max-width:calc(50vw - 24px)!important;height:68px!important;object-fit:contain;object-position:center;background:transparent;padding:0;border:0;border-radius:0;flex:0 1 140px!important}@media(max-width:600px){.footer-brand-logos{gap:6px}.footer-brand-logos img{width:112px!important;max-width:calc(50vw - 20px)!important;height:58px!important;flex-basis:112px!important}}
+
+/* Mobile: cabeçalho do Banco de Talentos reorganizado em duas linhas */
+@media(max-width:760px){
+ .head{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:14px 16px}
+ .brand-lockup{display:flex;align-items:center;gap:8px!important;flex:1 1 100%;min-width:0}
+ .brand-lockup .brand{flex:0 0 auto;min-width:0}
+ .brand-lockup .brand img{display:block;width:clamp(112px,36vw,136px)!important;max-width:136px!important;max-height:52px!important;height:auto!important;object-fit:contain}
+ .brand-divider{display:block!important;height:36px!important;margin:0 2px!important;flex:0 0 1px}
+ .brand-label{min-width:0;gap:3px}
+ .brand-label strong{font-size:11px!important;line-height:1.25}
+ .brand-label span{font-size:8px!important;line-height:1.35;white-space:normal!important;max-width:125px}
+ .header-social{width:100%;display:flex;align-items:center;justify-content:flex-start;gap:12px;min-width:0}
+ .header-social>a:not(.back){width:36px;height:36px;flex:0 0 36px}
+ .header-social .back{margin-left:auto!important;white-space:nowrap;font-size:11px}
+ main{margin:0;padding:0 0 40px}
+ .intro{min-height:0;padding:54px 20px 44px;background-position:center;background-size:cover}
+ .intro-copy{max-width:100%}
+ .intro h1{font-size:clamp(30px,8vw,40px);line-height:1.12;letter-spacing:-.8px}
+ .intro p{font-size:13px;line-height:1.75}
+ .intro .notice{font-size:11px;padding:12px 14px}
+}
+@media(max-width:420px){
+ .head{padding-inline:14px}
+ .brand-lockup .brand img{width:112px!important;max-width:112px!important}
+ .brand-label strong{font-size:10px!important}
+ .brand-label span{font-size:8px!important;max-width:112px}
+ .header-social{gap:10px}
+ .intro{padding:46px 16px 38px}
+}
+
 </style>
 <script type="application/ld+json">
 {
