@@ -165,10 +165,27 @@ main{width:100%;max-width:none;margin:0;padding:0 0 54px}
 @media(max-width:760px){
   .header-social::before{display:none}
 }
+
+/* Identificação do Banco de Talentos no cabeçalho */
+.head{gap:28px}
+.brand-lockup{display:flex;align-items:center;gap:clamp(16px,2.2vw,32px);min-width:0}
+.brand-divider{width:1px;height:48px;background:#ded9e6;flex:0 0 1px}
+.brand-label{display:flex;flex-direction:column;gap:4px;min-width:0}
+.brand-label strong{font-family:'Poppins',sans-serif;color:#5425A8;font-size:15px;font-weight:700;letter-spacing:.01em}
+.brand-label span{font-family:'Poppins',sans-serif;color:#77717e;font-size:11px;font-weight:400;white-space:nowrap}
+.header-social .back{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.header-social .back i{display:none}
+@media(max-width:760px){
+ .head{gap:12px}
+ .brand-lockup{gap:10px}
+ .brand-divider{height:38px}
+ .brand-label strong{font-size:11px}
+ .brand-label span{font-size:9px;white-space:normal;max-width:130px;line-height:1.35}
+}
 </style>
 </head>
 <body>
-<div class="topline"></div><header><div class="head"><a class="brand" href="index.html"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></a><nav class="header-social" aria-label="Redes sociais"><a href="https://www.instagram.com/legadoqueensina/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="bi bi-instagram"></i></a><a href="https://www.linkedin.com/company/legado-que-ensina/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin"></i></a><a class="back" href="index.html"><i class="bi bi-arrow-left"></i> Voltar ao site</a></nav></div></header>
+<div class="topline"></div><header><div class="head"><div class="brand-lockup"><a class="brand" href="index.html"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></a><div class="brand-divider"></div><div class="brand-label"><strong>Banco de Talentos</strong><span>Conectando profissionais à educação.</span></div></div><nav class="header-social" aria-label="Redes sociais"><a href="https://www.instagram.com/legadoqueensina/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="bi bi-instagram"></i></a><a href="https://www.linkedin.com/company/legado-que-ensina/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin"></i></a><a class="back" href="index.html">Voltar ao site</a></nav></div></header>
 <main>
 <section class="intro"><div class="intro-copy"><span class="eyebrow">Oportunidades futuras</span><h1>Banco de Talentos</h1><p>Faça parte da rede de profissionais do Legado que Ensina. Cadastre suas informações para que possamos conhecer sua formação, experiência e áreas de atuação.</p><div class="notice"><i class="bi bi-info-circle-fill"></i><span><strong>Cadastro para oportunidades futuras.</strong> Este formulário não representa uma vaga aberta. Os perfis serão consultados quando surgir uma necessidade compatível.</span></div></div></section>
 <div class="form-card"><form id="talentForm">
