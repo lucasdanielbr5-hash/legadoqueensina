@@ -146,6 +146,35 @@ body{top:0!important;position:static!important}
 @media(max-width:767px){.faq-list{grid-template-columns:1fr;gap:0}.faq-card{padding:19px 0}.faq-card h3{font-size:14px}}
 
 .footer-brand-logos{display:flex;align-items:center;justify-content:flex-start;gap:8px;width:max-content;max-width:100%;min-width:0}.footer-brand-logos img{display:block;width:140px!important;max-width:calc(50vw - 24px)!important;height:68px!important;object-fit:contain;object-position:center;background:transparent;padding:0;border:0;border-radius:0;flex:0 1 140px!important}@media(max-width:600px){.footer-brand-logos{gap:6px}.footer-brand-logos img{width:112px!important;max-width:calc(50vw - 20px)!important;height:58px!important;flex-basis:112px!important}}
+
+/* Mobile: menu, idiomas e conteúdo sem sobreposição */
+@media(max-width:991px){
+ .navbar,.navbar.scrolled{height:auto!important;min-height:68px!important}
+ .navbar .container,.navbar.scrolled .container{height:auto!important;min-height:68px!important;display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:8px!important;padding-top:8px;padding-bottom:8px}
+ .navbar-brand{display:none!important}
+ #language-picker,.navbar .language-picker{position:static!important;inset:auto!important;transform:none!important;order:0!important;margin:0 auto 0 0!important;display:flex!important;gap:5px!important;z-index:2!important}
+ #language-picker .language-option{width:34px!important;height:30px!important;flex:0 0 34px!important}
+ .navbar-toggler{display:block!important;order:1!important;margin:0 0 0 auto!important;flex:0 0 42px}
+ .navbar-collapse{order:2!important;flex:0 0 100%!important;width:100%!important;padding:8px 0 12px!important;background:#fff}
+ .navbar-nav{align-items:stretch!important;width:100%}
+ .navbar-nav .nav-link{display:flex;align-items:center;min-height:44px;padding:10px 4px!important;border-bottom:1px solid #eee9f5}
+ .navbar-collapse .nav-contact{display:block;text-align:center;margin:12px 0 2px!important}
+}
+@media(max-width:600px){
+ html,body{max-width:100%;overflow-x:hidden}
+ .hero{padding:46px 0 38px}
+ .hero h1{font-size:clamp(30px,8.5vw,37px);line-height:1.15;overflow-wrap:break-word}
+ .hero p{font-size:13px;line-height:1.75}
+ .section{padding:46px 0}
+ .section-head{margin-bottom:26px;padding-inline:8px}
+ .section-head h2{font-size:28px;line-height:1.2}
+ .site-footer{padding:40px 0 20px}
+ .site-footer .row>div{min-width:0}
+ .footer-brand-logos{max-width:100%;flex-wrap:nowrap}
+ .footer-brand-logos img{width:108px!important;max-width:calc(50vw - 20px)!important}
+ .whatsapp-float{right:14px;bottom:14px;width:52px;height:52px;font-size:27px}
+}
+
 </style>
 <script type="application/ld+json">
 {
