@@ -147,6 +147,25 @@ body{top:0!important;position:static!important}
 .site-footer .footer-bottom .footer-talent-link:hover{color:#5425a8!important;background:transparent!important;border-color:transparent!important;transform:none!important}
 .site-footer .footer-bottom .footer-talent-link::before,
 .site-footer .footer-bottom .footer-talent-link::after{content:none!important;display:none!important}
+
+/* Slides do destaque principal */
+.hero-slides{position:relative;min-height:360px;display:flex;align-items:flex-start}
+.hero-slide{display:none;width:100%;animation:hero-slide-in .45s ease both}
+.hero-slide.active{display:block}
+.hero-slide h1{max-width:760px}
+.hero-slide p{max-width:570px}
+.hero-slide-controls{display:flex;align-items:center;gap:13px;margin-top:22px}
+.hero-slide-arrow{width:36px;height:36px;display:grid;place-items:center;border:1px solid #ffffff75;border-radius:50%;background:transparent;color:#fff;cursor:pointer;transition:background .2s,border-color .2s}
+.hero-slide-arrow:hover{background:#ffffff20;border-color:#fff}
+.hero-slide-dots{display:flex;align-items:center;gap:8px}
+.hero-slide-dots button{width:8px;height:8px;padding:0;border:0;border-radius:10px;background:#ffffff70;cursor:pointer;transition:width .2s,background .2s}
+.hero-slide-dots button.active{width:24px;background:var(--yellow)}
+.hero-slide strong{color:#fff}
+@keyframes hero-slide-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:991px){.hero-slides{min-height:390px}}
+@media(max-width:575px){.hero-slides{min-height:470px}.hero-slide h1{font-size:clamp(34px,9vw,44px)}.hero-slide-controls{margin-top:18px}}
+@media(prefers-reduced-motion:reduce){.hero-slide{animation:none}}
+
 </style>
 <link rel="icon" type="image/png" href="https://i.imgur.com/06Ajg7l.png">
 <link rel="apple-touch-icon" href="https://i.imgur.com/06Ajg7l.png">
@@ -168,9 +187,28 @@ body{top:0!important;position:static!important}
 <main>
 <section class="hero" id="inicio" data-theme="purple"><div class="container"><div class="row align-items-center gy-4">
  <div class="col-lg-8 hero-copy">
-  <h1>Aprender no seu tempo. <span>Avançar com confiança.</span></h1>
-  <p>Acompanhamento psicopedagógico individualizado para crianças, com respeito ao ritmo, às habilidades e à história de cada uma.</p>
-  <div class="hero-actions"><a class="btn-yellow" href="#atendimento">Conheça o atendimento <i class="bi bi-arrow-down ms-2"></i></a><a class="btn-ghost" href="#como-funciona">Como funciona</a></div>
+  <div class="hero-slides" aria-live="polite">
+   <article class="hero-slide active" data-hero-slide="0">
+    <span class="eyebrow">Acompanhamento psicopedagógico</span>
+    <h1>Aprender no seu tempo. <span>Avançar com confiança.</span></h1>
+    <p>Acompanhamento psicopedagógico individualizado para crianças, com respeito ao ritmo, às habilidades e à história de cada uma.</p>
+    <div class="hero-actions"><a class="btn-yellow" href="#atendimento">Conheça o atendimento <i class="bi bi-arrow-down ms-2"></i></a><a class="btn-ghost" href="#como-funciona">Como funciona</a></div>
+   </article>
+   <article class="hero-slide" data-hero-slide="1" aria-hidden="true">
+    <span class="eyebrow">Programa de Atendimento Social · Legado para Todos</span>
+    <h1>Nenhuma criança deve ter seu aprendizado e futuro <span>limitados por condições financeiras.</span></h1>
+    <p>Oferecemos os mesmos planos de acompanhamento psicopedagógico do Legado que Ensina com <strong>50% de redução no valor</strong> para famílias de baixa renda.</p>
+    <div class="hero-actions"><a class="btn-yellow" href="https://wa.me/5543920036581?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20o%20Programa%20Legado%20para%20Todos." target="_blank" rel="noopener">Conheça o Legado para Todos <i class="bi bi-arrow-up-right ms-2"></i></a><a class="btn-ghost" href="#contato">Fale conosco</a></div>
+   </article>
+  </div>
+  <div class="hero-slide-controls" aria-label="Navegação dos destaques">
+   <button class="hero-slide-arrow" type="button" data-slide-prev aria-label="Slide anterior"><i class="bi bi-chevron-left"></i></button>
+   <div class="hero-slide-dots">
+    <button class="active" type="button" data-slide-to="0" aria-label="Mostrar apresentação do atendimento" aria-current="true"></button>
+    <button type="button" data-slide-to="1" aria-label="Mostrar Programa Legado para Todos" aria-current="false"></button>
+   </div>
+   <button class="hero-slide-arrow" type="button" data-slide-next aria-label="Próximo slide"><i class="bi bi-chevron-right"></i></button>
+  </div>
  </div>
  <div class="col-lg-4 hero-brand-col"><div class="hero-logo"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></div></div>
 </div></div></section>
@@ -238,6 +276,33 @@ document.querySelectorAll('.language-option').forEach(button=>button.addEventLis
 <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 <script>document.getElementById('whatsappContactForm').addEventListener('submit',function(event){event.preventDefault();const name=document.getElementById('contactName').value.trim();const subject=document.getElementById('contactSubject').value;const message=document.getElementById('contactMessage').value.trim();const text='Olá! Meu nome é '+name+'. Tenho interesse em: '+subject+'.'+(message?'Mensagem: '+message:'');window.open('https://wa.me/5543920036581?text='+encodeURIComponent(text),'_blank','noopener');});const siteNav=document.querySelector('.navbar');const updateNav=()=>siteNav.classList.toggle('scrolled',window.scrollY>100);updateNav();window.addEventListener('scroll',updateNav,{passive:true});document.querySelectorAll('.navbar-nav .nav-link').forEach(a=>a.addEventListener('click',()=>{const n=document.getElementById('nav');if(n.classList.contains('show'))bootstrap.Collapse.getOrCreateInstance(n).hide()}));</script>
 <script>window.addEventListener('scroll',()=>{const down=window.scrollY>20;document.querySelector('.navbar').classList.toggle('scrolled',down);document.querySelector('.brand-stripe').classList.toggle('scrolled',down)});</script>
+
+
+<script>
+(function(){
+ const slides=[...document.querySelectorAll('[data-hero-slide]')];
+ const dots=[...document.querySelectorAll('[data-slide-to]')];
+ const prev=document.querySelector('[data-slide-prev]');
+ const next=document.querySelector('[data-slide-next]');
+ if(slides.length<2||!prev||!next||dots.length!==slides.length)return;
+ let current=0, timer;
+ function show(index){
+  current=(index+slides.length)%slides.length;
+  slides.forEach((slide,i)=>{const active=i===current;slide.classList.toggle('active',active);slide.setAttribute('aria-hidden',String(!active));});
+  dots.forEach((dot,i)=>{const active=i===current;dot.classList.toggle('active',active);dot.setAttribute('aria-current',String(active));});
+ }
+ function restart(){clearInterval(timer);if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>show(current+1),8000);}
+ prev.addEventListener('click',()=>{show(current-1);restart();});
+ next.addEventListener('click',()=>{show(current+1);restart();});
+ dots.forEach((dot,i)=>dot.addEventListener('click',()=>{show(i);restart();}));
+ const hero=document.querySelector('.hero');
+ hero.addEventListener('mouseenter',()=>clearInterval(timer));
+ hero.addEventListener('mouseleave',restart);
+ hero.addEventListener('focusin',()=>clearInterval(timer));
+ hero.addEventListener('focusout',restart);
+ restart();
+})();
+</script>
 
 </body>
 </html>
