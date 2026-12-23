@@ -59,12 +59,30 @@ label,.legend{font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:
 .site-footer a{color:#fff;text-decoration:underline}
 @media(max-width:700px){.head{padding:14px 16px}.brand{font-size:16px}.brand span{font-size:9px}main{margin:24px auto 45px;padding:0 14px}.intro{padding-bottom:18px;margin-bottom:18px}h1{font-size:27px}.intro p{font-size:13px}.form-card{padding:22px 17px}.fields,.checks{grid-template-columns:1fr}.field.full{grid-column:auto}.check{padding:6px 0}.submit{width:100%}}
 
+
+/* Identidade visual Legado que Ensina */
+body{font-family:'Poppins',sans-serif;background:#f4f3f6}
+.head{gap:24px}.brand{display:flex;align-items:center;min-width:210px}.brand img{display:block;width:190px;max-height:76px;object-fit:contain;object-position:left center}
+.brand span{display:none}
+.intro{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr);gap:34px;align-items:stretch;padding:0 0 26px;border-bottom:1px solid #dedbe5}
+.intro-copy{align-self:center;padding:8px 0}
+.intro-photo{min-height:310px;overflow:hidden;border:1px solid #dedbe5;background:#e9e6ed}
+.intro-photo img{display:block;width:100%;height:100%;min-height:310px;max-height:365px;object-fit:cover;object-position:center}
+.eyebrow{font-family:'Poppins',sans-serif;color:#66518b;font-size:11px;font-weight:600;letter-spacing:1px}
+h1{font-family:'Poppins',sans-serif;font-weight:700;letter-spacing:-.8px;color:#302544;font-size:clamp(30px,3.2vw,39px)}
+.intro p{font-family:'Poppins',sans-serif;font-size:13px;line-height:1.85}
+.notice{font-family:'Poppins',sans-serif}
+.section-title,label,.legend,.field input,.field select,.field textarea,.check,.consent,.submit,.footnote,.site-footer{font-family:'Poppins',sans-serif}
+.section-title{font-weight:600}
+.field input,.field select,.field textarea{font-size:12px}
+@media(max-width:760px){.intro{grid-template-columns:1fr;gap:18px}.intro-photo{min-height:220px;order:-1}.intro-photo img{min-height:220px;max-height:260px}.intro-copy{padding:0}.brand img{width:155px}}
+
 </style>
 </head>
 <body>
-<div class="topline"></div><header><div class="head"><a class="brand" href="index.html">Legado que Ensina<span>Aprender hoje, transformar sempre</span></a><a class="back" href="index.html"><i class="bi bi-arrow-left"></i> Voltar ao site</a></div></header>
+<div class="topline"></div><header><div class="head"><a class="brand" href="index.html"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"></a><a class="back" href="index.html"><i class="bi bi-arrow-left"></i> Voltar ao site</a></div></header>
 <main>
-<div class="intro"><span class="eyebrow">Oportunidades futuras</span><h1>Faça parte do nosso Banco de Talentos</h1><p>Estamos conhecendo profissionais que desejam contribuir com trajetórias de aprendizagem. Cadastre seu perfil para que possamos entrar em contato quando surgir uma oportunidade compatível.</p><div class="notice"><i class="bi bi-info-circle-fill"></i><span><strong>Este cadastro não representa uma vaga aberta.</strong> As informações serão consultadas quando houver necessidade de profissionais para aulas de reforço escolar e acompanhamento das aprendizagens.</span></div></div>
+<div class="intro"><div class="intro-copy"><span class="eyebrow">Oportunidades futuras</span><h1>Banco de Talentos</h1><p>Faça parte da rede de profissionais do Legado que Ensina. Cadastre suas informações para que possamos conhecer sua formação, experiência e áreas de atuação.</p><div class="notice"><i class="bi bi-info-circle-fill"></i><span><strong>Cadastro para oportunidades futuras.</strong> Este formulário não representa uma vaga aberta. Os perfis serão consultados quando surgir uma necessidade compatível.</span></div></div><div class="intro-photo"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85" alt="Professora em atividade em uma sala de aula"></div></div>
 <div class="form-card"><form id="talentForm">
 <h2 class="section-title"><i class="bi bi-person-vcard"></i> Seus dados</h2>
 <div class="fields">
