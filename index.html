@@ -242,6 +242,18 @@ body{top:0!important;position:static!important}
  .footer-brand-logos img{width:108px!important;max-width:calc(50vw - 20px)!important}
 }
 
+
+/* Mobile: logomarca integrada ao início do destaque, sem ficar solta abaixo do texto */
+@media(max-width:575px){
+ .hero>.container>.row{display:flex;flex-direction:column;align-items:stretch;gap:0!important}
+ .hero-brand-col{order:0;width:100%;display:flex;justify-content:flex-start!important;align-items:center;margin:0 0 17px;padding:0 16px}
+ .hero-logo{width:clamp(128px,40vw,156px)!important;margin:0!important;transform:none!important}
+ .hero-copy{order:1;width:100%;padding:0 16px!important}
+ .hero-slides{min-height:0!important}
+ .hero-slide h1{font-size:clamp(30px,8.2vw,37px)!important;line-height:1.13}
+ .hero-slide-controls{margin-top:18px}
+ .hero{padding:88px 0 50px!important}
+}
 </style>
 <link rel="icon" type="image/png" href="https://i.imgur.com/06Ajg7l.png">
 <link rel="apple-touch-icon" href="https://i.imgur.com/06Ajg7l.png">
