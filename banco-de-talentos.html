@@ -273,6 +273,27 @@ main{width:100%;max-width:none;margin:0;padding:0 0 54px}
   .brand-label span{font-size:8px!important;white-space:normal!important;max-width:108px}
 }
 
+
+/* Rodapé idêntico ao site principal */
+.site-footer{background:#f6f6f8!important;color:#393544!important;padding:58px 0 22px!important;border-top:1px solid #e9e7ed!important;font-family:'Poppins',sans-serif!important;text-align:left!important;font-size:12px!important}
+.site-footer img{display:block;width:190px;max-width:100%;height:86px;object-fit:contain;object-position:left center;background:transparent;padding:0;border-radius:0}
+.site-footer p{font-size:12px;color:#686575;line-height:1.85;margin:0 0 13px}
+.site-footer .footer-tagline{font-size:14px;font-weight:700;color:#30283e;margin:18px 0 7px}
+.footer-heading{font-size:14px;font-weight:700;color:#30283e;margin:4px 0 20px}
+.footer-detail{display:flex;align-items:flex-start;gap:11px}
+.footer-detail i{color:#5425a8;font-size:16px;flex:0 0 18px;margin-top:1px}
+.site-footer a{color:#51406c!important;text-decoration:none;font-size:12px;overflow-wrap:anywhere}
+.site-footer a:hover{color:#5425a8!important}
+.footer-social{display:flex;gap:10px;margin:16px 0 10px}
+.footer-social a{width:38px;height:38px;display:grid;place-items:center;border:1px solid #d9d5e0;border-radius:50%;color:#51406c;font-size:17px;text-decoration:none;transition:background .2s,border-color .2s,color .2s}
+.footer-social a:hover{background:#5425a8;border-color:#5425a8;color:#fff!important}
+.site-footer .footer-bottom{border-top:1px solid #e2dfe7;padding-top:18px;margin-top:34px;font-size:10px;color:#777382}
+.site-footer .footer-bottom .footer-talent-link{font-size:10px!important;color:#76648d!important;display:inline-flex;align-items:center;gap:7px}
+.site-footer .footer-bottom .footer-talent-link:hover{color:#5425a8!important}
+.whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:1300;width:60px;height:60px;display:grid;place-items:center;border-radius:50%;background:#20c765;color:#fff!important;text-decoration:none;box-shadow:0 7px 24px #0003;font-size:31px;transition:transform .2s,box-shadow .2s}
+.whatsapp-float:hover{color:#fff!important;transform:translateY(-3px);box-shadow:0 10px 28px #0004}
+@media(max-width:575px){.site-footer{padding:42px 0 20px!important}.site-footer img{object-position:left}.whatsapp-float{right:16px;bottom:16px;width:56px;height:56px;font-size:29px}}
+
 </style>
 </head>
 <body>
@@ -282,8 +303,6 @@ main{width:100%;max-width:none;margin:0;padding:0 0 54px}
 <div class="form-card"><form id="talentForm" action="https://formsubmit.co/contato@legadoqueensina.com.br" method="POST" accept-charset="UTF-8">
 <input type="hidden" name="_subject" value="Novo cadastro | Banco de Talentos - Legado que Ensina">
 <input type="hidden" name="_template" value="table">
-<input type="hidden" name="_next" value="https://www.legadoqueensina.com.br/cadastro-enviado.html">
-
 <h2 class="section-title"><i class="bi bi-person-vcard"></i> Seus dados</h2>
 <div class="fields">
 <div class="field"><label for="full_name">Nome completo *</label><input id="full_name" name="full_name" required maxlength="140" autocomplete="name" placeholder="Seu nome e sobrenome"></div>
@@ -323,7 +342,7 @@ main{width:100%;max-width:none;margin:0;padding:0 0 54px}
 </form></div>
 <p class="footnote">Seus dados não serão exibidos publicamente. O formulário encaminha as informações ao e-mail contato@legadoqueensina.com.br por meio do serviço FormSubmit, que mantém os envios por até 30 dias. O envio não garante contratação nem representa promessa de vaga.</p>
 </main>
-<footer class="site-footer">© 2026 Legado que Ensina · Londrina – PR · <a href="mailto:contato@legadoqueensina.com.br">Contato e privacidade</a></footer>
+<footer class="site-footer"><div class="container"><div class="row gy-4 align-items-start"><div class="col-lg-4"><img src="https://i.imgur.com/06Ajg7l.png" alt="Legado que Ensina"><p class="footer-tagline">Aprender hoje, transformar sempre.</p><p>Um olhar individualizado para cada trajetória de aprendizagem.</p></div><div class="col-sm-6 col-lg-4"><h2 class="footer-heading">Atendimento</h2><p class="footer-detail"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i><span>Londrina – Paraná<br>Atendimento presencial mediante agendamento.</span></p><p class="footer-detail"><i class="bi bi-envelope-fill" aria-hidden="true"></i><a href="mailto:contato@legadoqueensina.com.br">contato@legadoqueensina.com.br</a></p><p class="footer-detail"><i class="bi bi-whatsapp" aria-hidden="true"></i><a href="https://wa.me/5543920036581" target="_blank" rel="noopener"> (43) 92003-6581</a></p></div><div class="col-sm-6 col-lg-4"><h2 class="footer-heading">Conecte-se</h2><p>Acompanhe o Legado que Ensina nas redes sociais.</p><div class="footer-social" aria-label="Redes sociais"><a href="https://www.instagram.com/legadoqueensina/" target="_blank" rel="noopener" aria-label="Instagram do Legado que Ensina" title="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a><a href="https://www.linkedin.com/company/legado-que-ensina/" target="_blank" rel="noopener" aria-label="LinkedIn do Legado que Ensina" title="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a></div></div></div><div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2"><span>© 2026 Legado que Ensina. Todos os direitos reservados.</span><span>Londrina – PR</span><a class="footer-talent-link" href="banco-de-talentos.html">Banco de Talentos <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></div></div></footer><a class="whatsapp-float" href="https://wa.me/5543920036581" target="_blank" rel="noopener" aria-label="Fale diretamente com o Legado que Ensina pelo WhatsApp" title="Fale conosco pelo WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
 <script>
 const form=document.getElementById('talentForm'),statusBox=document.getElementById('formStatus'),submitButton=document.getElementById('submitButton');
 function selected(name){return [...form.querySelectorAll('input[name="'+name+'"]:checked')].map(el=>el.value)}
